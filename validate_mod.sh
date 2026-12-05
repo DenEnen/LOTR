@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 set -e
+echo "Validating mod scripts using tools/validate_scripts.py..."
+python3 tools/validate_scripts.py
 
 echo "Packaging mod (including private assets) using tools/build_zip_py.py..."
 python3 tools/build_zip_py.py --include-private
