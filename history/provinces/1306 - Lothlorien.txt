@@ -1,0 +1,7 @@
+# 1306 - Lothlorien
+1306 = {
+    owner = LOR
+    controller = LOR
+    culture = silvan
+    add_core = LOR
+}

@@ -1,0 +1,7 @@
+# 1103 - Anorien
+1103 = {
+    owner = ARN
+    controller = ARN
+    culture = dunedain
+    add_core = ARN
+}

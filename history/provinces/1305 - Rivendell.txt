@@ -1,0 +1,7 @@
+# 1305 - Rivendell
+1305 = {
+    owner = RIV
+    controller = RIV
+    culture = sindar
+    add_core = RIV
+}

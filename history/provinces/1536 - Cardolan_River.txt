@@ -1,0 +1,7 @@
+# 1536 - Cardolan River
+1536 = {
+    owner = CAR
+    controller = CAR
+    culture = dunedain
+    add_core = CAR
+}

@@ -1,0 +1,7 @@
+# 1531 - Fornost
+1531 = {
+    owner = ART
+    controller = ART
+    culture = dunedain
+    add_core = ART
+}
