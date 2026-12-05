@@ -65,3 +65,7 @@ l_english:
   lotr.destroy_ring.t: "The One Ring is Destroyed"
   lotr.destroy_ring.d: "The One Ring has been destroyed in the fires of Orodruin; its power is ended."
 
+
+  lotr.9010.t: "Debug: Assign Ring to Mordor"
+  lotr.9010.d: "Debug helper event: assigns the One Ring to Mordor for testing."
+

@@ -1,0 +1,12 @@
+# lotr_debug_assign.txt
+
+# Debug helper: assign the One Ring to Mordor for quick testing
+lotr.9010 = {
+    id = lotr.9010
+    title = lotr.9010.t
+    desc = lotr.9010.d
+    is_triggered_only = yes
+    immediate = {
+        trigger_event = { id = lotr.assign_ring who = MOR province = 1001 }
+    }
+}
