@@ -318,3 +318,7 @@ l_english:
   call_last_alliance_desc: "Rally Elves and Men for a great war against the Dark."
   lotr.2135.t: "After the Last Alliance"
   lotr.2135.d: "(Already appended earlier)"
+  lotr.3101.t: "A New Reunited Kingdom"
+  lotr.3101.d: "The leaders of Men must decide whether to reunite Arnor and Gondor under one crown."
+  lotr.3101.a: "Crown the Heir - Restore the Line"
+  lotr.3101.b: "Rebuild by Council"
