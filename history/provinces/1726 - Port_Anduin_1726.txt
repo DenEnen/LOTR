@@ -1,0 +1,7 @@
+# 1726 - Port Anduin
+1726 = {
+    owner = GON
+    controller = GON
+    culture = men
+    add_core = GON
+}

@@ -1,0 +1,7 @@
+# 1708 - Minas Anor
+1708 = {
+    owner = GON
+    controller = GON
+    culture = men
+    add_core = GON
+}

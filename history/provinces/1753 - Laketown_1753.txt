@@ -1,0 +1,7 @@
+# 1753 - Laketown (Esgaroth)
+1753 = {
+    owner = RHO
+    controller = RHO
+    culture = men
+    add_core = RHO
+}

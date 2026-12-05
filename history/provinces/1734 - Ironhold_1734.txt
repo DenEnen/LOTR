@@ -1,0 +1,7 @@
+# 1734 - Ironhold
+1734 = {
+    owner = DWR
+    controller = DWR
+    culture = dwarvish
+    add_core = DWR
+}

@@ -1,0 +1,7 @@
+# 1800 - High Spire
+1800 = {
+    owner = DWR
+    controller = DWR
+    culture = dwarvish
+    add_core = DWR
+}
