@@ -300,3 +300,7 @@ l_english:
   lotr_arnor_fragmented_desc: "Arnor fragmenting: unrest and loss of manpower."
   lotr_rohan_founded_desc: "House of the Horse: improved cavalry and manpower."
   lotr_erebor_restored_desc: "Erebor restored: production and recruitment benefits from the mines."
+  lotr.2135.t: "After the Last Alliance"
+  lotr.2135.d: "The Last Alliance's success changes the balance: Mordor's strength wanes and the victors are celebrated."
+  lotr.2136.t: "Last Alliance Fails"
+  lotr.2136.d: "The Alliance failed to defeat the Dark; Mordor's shadow persists and northern realms suffer."

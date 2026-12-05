@@ -1,0 +1,7 @@
+# 1101 - Minas Tirith
+1101 = {
+    owner = GON
+    controller = GON
+    culture = dunedain
+    add_core = GON
+}

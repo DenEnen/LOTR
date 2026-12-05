@@ -1,0 +1,43 @@
+decisions = {
+
+  accept_numenor_survivors = {
+    potential = {
+      has_global_flag = numenor_downfall_happened
+      NOT = { has_global_flag = numenor_survivors_resettled }
+    }
+    allow = {
+      is_human = yes
+    }
+    effect = {
+      set_global_flag = numenor_survivors_resettled
+      add_country_modifier = { who = GON modifier = refugee_settlement days = 36500 }
+      add_country_modifier = { who = ARN modifier = refugee_settlement days = 36500 }
+      add_province_modifier = { province = 1532 modifier = prov_refugee days = 36500 }
+      add_province_modifier = { province = 1533 modifier = prov_refugee days = 36500 }
+    }
+    ai_will_do = {
+      factor = 0.5
+    }
+  }
+
+  call_last_alliance = {
+    potential = {
+      date = { year = 3434 month = 1 day = 1 }
+      NOT = { has_global_flag = lotr_last_alliance_called }
+    }
+    allow = {
+      any_country = {
+        exists = yes
+      }
+    }
+    effect = {
+      set_global_flag = lotr_last_alliance_called
+      # Trigger the Last Alliance event chain
+      trigger_event = { id = lotr.2130 }
+    }
+    ai_will_do = {
+      factor = 0.8
+    }
+  }
+
+}
