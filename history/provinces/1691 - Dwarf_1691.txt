@@ -1,0 +1,7 @@
+# 1691 - Dwarf_1691
+1691 = {
+    owner = DWR
+    controller = DWR
+    culture = dwarvish
+    add_core = DWR
+}

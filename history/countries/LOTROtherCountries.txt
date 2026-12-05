@@ -45,7 +45,7 @@ ISG = {
     government = feudal
     culture = dunedain
     capital = 1401
-    ruler = { name = "Saruman" dynasty = "White Council" }
+    ruler = { name = "Saruman" dynasty = "White Council" portrait = "GFX_portrait_ISG" }
 }
 
 HOB = {
@@ -61,7 +61,7 @@ DWR = {
     government = monarchy
     culture = dwarvish
     capital = 1601
-    ruler = { name = "Thorin" dynasty = "Durin" }
+    ruler = { name = "Thorin" dynasty = "Durin" portrait = "GFX_portrait_DWR" }
 }
 
 HAR = {

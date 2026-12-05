@@ -1,0 +1,7 @@
+# 1641 - Rhovanion_1641
+1641 = {
+    owner = RHO
+    controller = RHO
+    culture = men
+    add_core = RHO
+}

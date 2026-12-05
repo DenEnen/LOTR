@@ -132,3 +132,21 @@ l_english:
   lotr.3020.d: "The fellowship's plan has borne fruit; hope is renewed throughout the West."
   lotr.3030.t: "Fellowship: Failure"
   lotr.3030.d: "The fellowship has failed in its task; the world grows darker."
+  lotr.7000.t: "The Last Alliance Forms"
+  lotr.7000.d: "A grand alliance of Elves and Men marches against the Shadow."
+
+  lotr.7010.t: "Arnor's Fate"
+  lotr.7010.d: "The realms of the North face a terrible choice as new threats rise."
+  lotr.7010.a: "Stand and defend the North"
+  lotr.7010.b: "Accept fragmentation and seek safety"
+
+  lotr.7020.t: "The Rise of Angmar"
+  lotr.7020.d: "A new power stalks the North, carving kingdoms from the polity of Arnor."
+
+  lotr.7030.t: "The Great Battle"
+  lotr.7030.d: "A titanic battle decides whether the Shadow or the Free Peoples hold sway."
+  lotr.7030.a: "Victory for Gondor"
+  lotr.7030.b: "Victory for Mordor"
+
+  lotr.7040.t: "The Age of Men Begins"
+  lotr.7040.d: "With the Ring destroyed, the dominance of Men is assured and a new age dawns."

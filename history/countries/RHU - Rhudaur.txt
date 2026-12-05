@@ -5,5 +5,5 @@ RHU = {
     government = monarchy
     culture = dunedain
     capital = 1517
-    ruler = { name = "Rhuadan" dynasty = "House of Rhudaur" }
+    ruler = { name = "Rhuadan" dynasty = "House of Rhudaur" portrait = "GFX_portrait_RHU" }
 }

@@ -5,5 +5,5 @@ CAR = {
     government = monarchy
     culture = dunedain
     capital = 1516
-    ruler = { name = "Amlaith" dynasty = "House of Cardolan" }
+    ruler = { name = "Amlaith" dynasty = "House of Cardolan" portrait = "GFX_portrait_CAR" }
 }

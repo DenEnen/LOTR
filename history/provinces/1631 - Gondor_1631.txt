@@ -1,0 +1,7 @@
+# 1631 - Gondor_1631
+1631 = {
+    owner = GON
+    controller = GON
+    culture = men
+    add_core = GON
+}
