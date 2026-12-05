@@ -122,4 +122,76 @@ country_modifier = {
     tooltip = lotr_erebor_restored_desc
   }
 
+fellowship_formed = {
+	icon = "gfx/interface/icons/modifiers/alliance.dds"
+	modifier = {
+		diplomatic_reputation = 0.15
+		army_morale = 0.05
+	}
+	tooltip = "lotr_fellowship_formed_desc"
+}
+
+fellowship_triumph = {
+	icon = "gfx/interface/icons/modifiers/crown.dds"
+	modifier = {
+		prestige = 0.25
+		stability = 1
+	}
+	tooltip = "lotr_fellowship_triumph_desc"
+}
+
+fellowship_broken = {
+	icon = "gfx/interface/icons/modifiers/harm.dds"
+	modifier = {
+		army_morale = -0.10
+		unrest = 1
+	}
+	tooltip = "lotr_fellowship_broken_desc"
+}
+
+beleriand_intact = {
+	icon = "gfx/interface/icons/modifiers/liberty.dds"
+	modifier = {
+		national_manpower = 0.10
+		prestige = 0.10
+	}
+	tooltip = "lotr_beleriand_intact_desc"
+}
+
+numenor_survived = {
+	icon = "gfx/interface/icons/modifiers/shield.dds"
+	modifier = {
+		naval_power = 0.25
+		global_tax = 0.15
+	}
+	tooltip = "lotr_numenor_survived_desc"
+}
+
+dwarrowdelf_restored = {
+	icon = "gfx/interface/icons/modifiers/mine.dds"
+	modifier = {
+		production_income = 0.20
+		fort_defense = 0.15
+	}
+	tooltip = "lotr_dwarrowdelf_restored_desc"
+}
+
+mordor_shattered = {
+	icon = "gfx/interface/icons/modifiers/harm.dds"
+	modifier = {
+		army_morale = -0.50
+		army_size = -0.40
+		unrest = 5
+	}
+	tooltip = "lotr_mordor_shattered_desc"
+}
+
+dark_lord_triumphant = {
+	icon = "gfx/interface/icons/modifiers/war.dds"
+	modifier = {
+		army_size = 0.35
+		army_morale = 0.20
+		prestige = 0.20
+	}
+	tooltip = "lotr_dark_lord_triumphant_desc"
 }
