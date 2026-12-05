@@ -15,3 +15,11 @@ ProvinceID,Name,Owner,Culture,Terrain,Latitude,Longitude
 1203,Numenor_City1,NUM,dunedain,island,12.75,-10.25
 1303,Beleriand_Port,BEL,elven,coast,45.20,-5.20
 1304,Beleriand_Islet,BEL,elven,island,45.25,-5.30
+1401,Forochel_North,FOR,ice,coast,62.00,-8.00
+1402,Forochel_South,FOR,ice,tundra,61.50,-8.10
+1501,Eriador_1,ERI,dunedain,plains,35.50,-2.00
+1502,Arnor_City,ARN,dunedain,plains,35.60,-2.10
+1503,Rhovanion_South,RHO,men,forest,36.50,1.00
+1504,Rohan_Plains,ROH,men,plains,36.60,0.50
+1505,Isengard,ISG,men,forest,36.30,0.20
+1506,Lindon_Coast,LIN,elven,coast,46.00,-4.00
