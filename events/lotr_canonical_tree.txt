@@ -1,0 +1,333 @@
+# lotr_canonical_tree.txt
+# Skeleton of canonical events across Ages (IDs 8100..8129)
+
+lotr.8100 = {
+    id = lotr.8100
+    title = lotr.8100.t
+    desc = lotr.8100.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8100_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8101 = {
+    id = lotr.8101
+    title = lotr.8101.t
+    desc = lotr.8101.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8101_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8102 = {
+    id = lotr.8102
+    title = lotr.8102.t
+    desc = lotr.8102.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8102_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8103 = {
+    id = lotr.8103
+    title = lotr.8103.t
+    desc = lotr.8103.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8103_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8104 = {
+    id = lotr.8104
+    title = lotr.8104.t
+    desc = lotr.8104.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8104_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8105 = {
+    id = lotr.8105
+    title = lotr.8105.t
+    desc = lotr.8105.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8105_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8106 = {
+    id = lotr.8106
+    title = lotr.8106.t
+    desc = lotr.8106.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8106_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8107 = {
+    id = lotr.8107
+    title = lotr.8107.t
+    desc = lotr.8107.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8107_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8108 = {
+    id = lotr.8108
+    title = lotr.8108.t
+    desc = lotr.8108.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8108_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8109 = {
+    id = lotr.8109
+    title = lotr.8109.t
+    desc = lotr.8109.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8109_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8110 = {
+    id = lotr.8110
+    title = lotr.8110.t
+    desc = lotr.8110.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8110_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8111 = {
+    id = lotr.8111
+    title = lotr.8111.t
+    desc = lotr.8111.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8111_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8112 = {
+    id = lotr.8112
+    title = lotr.8112.t
+    desc = lotr.8112.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8112_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8113 = {
+    id = lotr.8113
+    title = lotr.8113.t
+    desc = lotr.8113.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8113_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8114 = {
+    id = lotr.8114
+    title = lotr.8114.t
+    desc = lotr.8114.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8114_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8115 = {
+    id = lotr.8115
+    title = lotr.8115.t
+    desc = lotr.8115.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8115_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8116 = {
+    id = lotr.8116
+    title = lotr.8116.t
+    desc = lotr.8116.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8116_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8117 = {
+    id = lotr.8117
+    title = lotr.8117.t
+    desc = lotr.8117.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8117_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8118 = {
+    id = lotr.8118
+    title = lotr.8118.t
+    desc = lotr.8118.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8118_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8119 = {
+    id = lotr.8119
+    title = lotr.8119.t
+    desc = lotr.8119.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8119_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8120 = {
+    id = lotr.8120
+    title = lotr.8120.t
+    desc = lotr.8120.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8120_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8121 = {
+    id = lotr.8121
+    title = lotr.8121.t
+    desc = lotr.8121.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8121_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8122 = {
+    id = lotr.8122
+    title = lotr.8122.t
+    desc = lotr.8122.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8122_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8123 = {
+    id = lotr.8123
+    title = lotr.8123.t
+    desc = lotr.8123.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8123_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8124 = {
+    id = lotr.8124
+    title = lotr.8124.t
+    desc = lotr.8124.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8124_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8125 = {
+    id = lotr.8125
+    title = lotr.8125.t
+    desc = lotr.8125.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8125_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8126 = {
+    id = lotr.8126
+    title = lotr.8126.t
+    desc = lotr.8126.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8126_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8127 = {
+    id = lotr.8127
+    title = lotr.8127.t
+    desc = lotr.8127.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8127_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8128 = {
+    id = lotr.8128
+    title = lotr.8128.t
+    desc = lotr.8128.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8128_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
+lotr.8129 = {
+    id = lotr.8129
+    title = lotr.8129.t
+    desc = lotr.8129.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_event_8129_happened
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+    }
+}
+
