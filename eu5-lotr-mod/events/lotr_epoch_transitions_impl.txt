@@ -1,0 +1,51 @@
+# lotr_epoch_transitions_impl.txt
+# Improved epoch transition events with calls to the sink_provinces scripted effect.
+# These events use canonical Tolkien years discovered earlier: Downfall of Numenor SA 3319,
+# War of Wrath / Beleriand sinks at the end of the First Age (FA 590).
+
+lotr.4000 = {
+    # Downfall of Numenor (Second Age 3319)
+    id = lotr.4000
+    title = lotr.4000.t
+    desc = lotr.4000.d
+    trigger = {
+        date = { year = 3319 month = 1 day = 1 }
+        NOT = { has_global_flag = numenor_downfall_happened }
+    }
+    immediate = {
+        set_global_flag = numenor_downfall_happened
+        # Example: sink a set of Numenorean provinces (IDs are sample placeholders)
+        # Looping is done by repeated scripted calls; many engines require per-province calls.
+        run_scripted_effect = { id = lotr.sink_provinces province = 1201 }
+        run_scripted_effect = { id = lotr.sink_provinces province = 1202 }
+        run_scripted_effect = { id = lotr.sink_provinces province = 1203 }
+
+        # Create refugee scatter events (prototype); actual implementation should
+        # choose nearest friendly provinces and give them population/immigration modifiers.
+        # trigger_event = { id = lotr.4010 }
+    }
+}
+
+lotr.5000 = {
+    # War of Wrath: Beleriand Sinks (end of First Age, FA 590)
+    id = lotr.5000
+    title = lotr.5000.t
+    desc = lotr.5000.d
+    trigger = {
+        date = { year = 590 month = 12 day = 1 }
+        NOT = { has_global_flag = beleriand_sunk }
+    }
+    immediate = {
+        set_global_flag = beleriand_sunk
+        # Sink sample Beleriand provinces
+        run_scripted_effect = { id = lotr.sink_provinces province = 1301 }
+        run_scripted_effect = { id = lotr.sink_provinces province = 1302 }
+        run_scripted_effect = { id = lotr.sink_provinces province = 1303 }
+        run_scripted_effect = { id = lotr.sink_provinces province = 1304 }
+
+        # Update world state: destroy or relocate kingdoms in the northwest
+        # trigger_event = { id = lotr.5010 }
+    }
+}
+
+# Example helper event stubs (refugees, state updates) can be added here.

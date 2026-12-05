@@ -1,0 +1,62 @@
+country_modifier = {
+  ring_corruption = {
+    icon = intrigue
+    modifier = {
+      global_tax = -0.05
+      army_morale = -0.05
+    }
+    tooltip = lotr_ring_corruption_desc
+  }
+
+  lotr_ring_holder_bonus = {
+    icon = prestige
+    modifier = {
+      prestige = 0.10
+    }
+    tooltip = lotr_ring_holder_bonus_desc
+  }
+
+  mordor_ring_influence = {
+    icon = war
+    modifier = {
+      army_size = 0.20
+      recruitment_speed = 0.10
+    }
+    tooltip = lotr_mordor_ring_influence_desc
+  }
+
+  age_of_men_benefit = {
+    icon = liberty
+    modifier = {
+      national_manpower = 0.15
+      diplomatic_reputation = 0.05
+    }
+    tooltip = lotr_age_of_men_desc
+  }
+
+  ring_bearer_keep = {
+    icon = crown
+    modifier = {
+      stability = -1
+      prestige = 0.05
+    }
+    tooltip = lotr_bearer_keep_desc
+  }
+
+  ring_bearer_failed_destroy = {
+    icon = harm
+    modifier = {
+      unrest = 2
+      prestige = -0.10
+    }
+    tooltip = lotr_bearer_failed_desc
+  }
+
+  lotr_history_note_days = {
+    icon = info
+    modifier = {
+      prestige = 0.00
+    }
+    tooltip = lotr_history_note_desc
+  }
+}

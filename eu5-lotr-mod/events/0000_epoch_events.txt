@@ -1,0 +1,51 @@
+# events/0000_epoch_events.txt
+# Prototype event stubs and utilities (pseudo-Paradox format)
+
+# NOTE: This file contains pseudocode-like event stubs to show the intended
+# logic. They will be converted to the correct EU5 event syntax during scripting.
+
+# Utility: sink_provinces(province_list)
+# - sets province terrain to sea
+# - removes owner and cores
+# - adds province modifier "prov_sunken"
+# - applies sunken overlay gfx
+
+# Example pseudo-event: Downfall of Numenor
+# event = {
+#   id = lotr_event.1000
+#   title = "The Downfall of Numenor"
+#   trigger = { date = 3319.1.1 } # placeholder: canonical year to be set later
+#   immediate = {
+#     set_flag = numenor_downfall_happened
+#     sink_provinces = { 1201 1202 1203 1204 1205 } # province IDs placeholder
+#     create_refugee_events = { from = 1201 to = 1300 probability = 80 }
+#     disperse_numenoreans_to = { "Gondor" "Lossarnach" "Corsairs" }
+#   }
+# }
+
+# Example pseudo-event: The Ring is Found (early chain)
+# event = {
+#   id = lotr_event.2000
+#   title = "A Ring is Found"
+#   trigger = { any_character_has_item = the_one_ring = no }
+#   immediate = {
+#     create_item = { id = the_one_ring forged_date = 1600 } # placeholder
+#     assign_item_to_character = { char_id = random_named_character }
+#     set_global_variable = { lotr_ring_exists true }
+#   }
+# }
+
+# Example pseudo-event: Ring Destruction (Mount Doom)
+# event = {
+#   id = lotr_event.3000
+#   title = "Mount Doom: The End"
+#   trigger = { the_one_ring.destroyed = yes }
+#   immediate = {
+#     remove_modifier_from_country = { target = "Mordor" name = mordor_ring_influence }
+#     apply_global_modifier = { name = "Age_of_Men" duration = 36500 }
+#     spawn_narrative_events = { "Aragorn_Crowned" "Elves_Leave" }
+#   }
+# }
+
+# The above stubs will be replaced with correct syntax and proper province IDs
+# once the map data and canonical dates are finalized.

@@ -1,0 +1,26 @@
+# lotr_debug_start.txt
+# Debug event: triggers at game year 1 to make initial content visible for testing.
+
+lotr.9000 = {
+    id = lotr.9000
+    title = lotr.9000.t
+    desc = lotr.9000.d
+    trigger = {
+        date = { year = 1 month = 1 day = 1 }
+        NOT = { has_global_flag = lotr_debug_ran }
+    }
+    immediate = {
+        set_global_flag = lotr_debug_ran
+        # Quick test setup: set Ring forged and assigned, mark fellowship success,
+        # then trigger the Ring destruction effect so you see its aftermath immediately.
+        set_global_flag = lotr_ring_forged
+        set_global_flag = lotr_ring_assigned
+        set_global_value = { name = lotr_one_ring_state value = 3 }
+        set_global_value = { name = lotr_ring_holder_province value = 1001 }
+        set_global_string = { name = lotr_ring_holder_country value = "MOR" }
+        set_global_flag = lotr_fellowship_success
+        set_global_flag = lotr_ring_destroyed
+        # Run the scripted effect that handles ring destruction consequences
+        run_scripted_effect = lotr.on_ring_destroyed
+    }
+}

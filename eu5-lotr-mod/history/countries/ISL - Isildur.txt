@@ -1,0 +1,14 @@
+# ISL - Isildur (prototype history entry)
+# Country tag: ISL (Isildur / Remnant of Arnor)
+
+ISL = {
+    name = "Isildur's Remnant"
+    government = monarchy
+    culture = dunedain
+    capital = 1103
+    ruler = {
+        name = "Isildur"
+        dynasty = "Line of Elendil"
+    }
+    # Placeholder modifiers: the ring is taken by Isildur in 3441 (event lotr.1100)
+}

@@ -1,0 +1,14 @@
+ProvinceID,Name,Owner,Culture,Terrain,Latitude,Longitude
+1001,Mount_Doom,MOR,orc,mountain,34.00,-1.00
+1002,Barad_dur,MOR,orc,plains,34.10,-1.02
+1003,Mordor_Plains,MOR,orc,plains,34.20,-1.05
+1101,Minas_Tirith,GON,dunedain,plains,36.00,0.00
+1102,Osgiliath,GON,dunedain,river,36.10,0.10
+1103,Anorien,GON,dunedain,plains,36.20,0.20
+1201,Numenor_Port1,NUM,dunedain,island,12.00,-10.00
+1202,Numenor_Port2,NUM,dunedain,island,12.50,-10.20
+1301,Beleriand_Coast,BEL,elven,coast,45.00,-5.00
+1302,Dorthonion,BEL,elven,forest,45.10,-5.10
+
+# NOTE: This CSV is a small sample for prototype purposes. A full high-fidelity
+# province dataset will include thousands of province entries and map bitmaps.

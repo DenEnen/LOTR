@@ -1,0 +1,72 @@
+# lotr_scripted_effects_impl.txt
+# Scripted effects used by lotr events. These are engine-style helpers
+# that encapsulate multi-step operations (prov sinking, ring destruction effects).
+# The precise function names and calls may need small adjustments for EU5.
+
+lotr.sink_provinces = {
+    # Usage (from an event): run_scripted_effect = { id = lotr.sink_provinces provinces = { 1201 1202 1203 } }
+    # NOTE: Many Paradox engines do not pass arrays directly; the calling event can
+    # set temporary flags or call the effect repeatedly for each province.
+
+    # Prototype implementation (pseudo-steps):
+    # - add a permanent province modifier that prevents buildings and makes province sea
+    # - clear owner and remove cores
+    # - add an overlay gfx tag (developer action)
+
+    # --- Begin prototype ---
+    # The engine may require calling this effect for one province at a time.
+    # We provide a single-province implementation; callers should loop where necessary.
+
+    change_province_terrain = {
+        # PSEUDO-COMMAND: set province terrain to sea/ocean
+        # Replace with correct EU5 function if different (e.g., set_province_terrain)
+        # example: set_province_terrain = sea
+    }
+
+    # Remove ownership and cores (pseudo-commands)
+    remove_province_owner = yes
+    remove_province_cores = yes
+
+    # Add the "sunken" permanent province modifier
+    add_province_modifier = { modifier = prov_sunken days = -1 }
+
+    # Play a visual overlay if the engine supports overlays
+    # set_province_overlay = { overlay = "gfx/provinces/overlays/sunken/<id>.dds" }
+
+    # Optionally spawn refugees in neighbouring provinces (prototype rule)
+    # spawn_refugees_nearby = yes
+    # --- End prototype ---
+}
+
+lotr.on_ring_destroyed = {
+    # Global scripted effect executed when the One Ring is destroyed.
+    # Responsibilities:
+    # - Remove Mordor's special ring-based bonuses
+    # - Apply "Age of Men" global modifier that benefits Free Peoples
+    # - Trigger narrative events: Aragorn crowned, Elves depart, Sauron removed, etc.
+
+    # Remove Mordor's ring-influence modifier (if present)
+    remove_country_modifier = { modifier = mordor_ring_influence }
+
+    # Apply a long-lasting global modifier "age_of_men" (prototype)
+    add_global_modifier = { modifier = age_of_men days = 36500 }
+
+    # Give small permanent bonuses to nations aligned with the Free Peoples
+    # (This is an example loop - replace with explicit calls for major tags.)
+    # add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+    # add_country_modifier = { who = ROH modifier = age_of_men_benefit days = 36500 }
+
+    # Trigger narrative events for major outcomes
+    trigger_event = { id = lotr.3100 } # Aragorn crowned (prototype)
+    trigger_event = { id = lotr.3200 } # Elves depart (prototype)
+
+    # For Mordor: heavy morale/army collapse
+    # add_country_modifier = { who = MOR modifier = mordor_shattered days = 36500 }
+}
+
+# Notes for integration
+# - Many of the pseudo-commands used above (change_province_terrain, remove_province_owner,
+#   set_province_overlay, spawn_refugees_nearby) are annotated as placeholders. When testing
+#   in EU5, replace them with the engine-accurate scripting calls. The overall structure
+#   (flags, global values, modifiers, and triggered events) follows Paradox's usual modding patterns.
+

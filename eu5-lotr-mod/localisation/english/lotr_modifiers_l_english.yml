@@ -1,0 +1,9 @@
+l_english:
+  lotr_ring_corruption_desc: "The One Ring corrupts the realm that holds it, sapping strength and morale."
+  lotr_ring_holder_bonus_desc: "Possessing the Ring grants dangerous prestige and influence."
+  lotr_mordor_ring_influence_desc: "Mordor's armies swell with the power of the Ring."
+  lotr_age_of_men_desc: "The shadow falls; the Age of Men begins and they prosper."
+  lotr_bearer_keep_desc: "The bearer has refused to destroy the Ring and clings to power."
+  lotr_bearer_failed_desc: "An attempt to throw away the Ring has failed, bringing shame."
+  lotr_history_note_desc: "A historical marker used by the mod for logs and notes."
+  lotr_prov_sunken_desc: "This province has been submerged by cataclysmic events and is impassable."

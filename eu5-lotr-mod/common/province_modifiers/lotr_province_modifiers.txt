@@ -1,0 +1,14 @@
+province_modifier = {
+  prov_sunken = {
+    # Prototype province modifier for "sunken" provinces.
+    # Adapt keys to EU5 syntax if necessary.
+    icon = sea
+    potential = {}
+    is_sea = yes
+    goods_produced = -1
+    tax = -0.50
+    building_slots = -10
+    # Localisation key (defined in localisation files)
+    tooltip = lotr_prov_sunken_desc
+  }
+}

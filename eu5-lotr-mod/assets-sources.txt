@@ -1,0 +1,67 @@
+ASSET SOURCES & CREDIT LOG
+
+# For every asset downloaded into gfx/art/ list the following fields:
+# - saved_filename: (relative path under gfx/art/)
+# - original_url: (where it was downloaded from)
+# - artist: (artist or uploader name)
+# - license_or_notes: (e.g., "Copyright - private use only", "CC-BY-4.0", etc.)
+# - date_downloaded: YYYY-MM-DD
+# - credit_line: (text to show in credits.txt)
+
+# Example entry:
+# saved_filename: gfx/art/aragorn_portrait_1024.jpg
+# original_url: https://example.com/artist/aragorn.jpg
+# artist: John Doe
+# license_or_notes: Copyright (private use). Ask before distribution.
+# date_downloaded: 2026-12-05
+# credit_line: "Aragorn portrait by John Doe (https://example.com/artist)"
+
+# (Start adding entries below as assets are downloaded.)
+saved_filename: gfx/art/private_assets/fellowship_ebay_1.jpg
+original_url: https://i.ebayimg.com/images/g/5DkAAOSwPfljJRXX/s-l1200.jpg
+artist: unknown
+license_or_notes: Copyrighted fan art — private use only
+date_downloaded: 2026-12-05
+credit_line: "Source: https://i.ebayimg.com/images/g/5DkAAOSwPfljJRXX/s-l1200.jpg"
+
+saved_filename: gfx/art/private_assets/fellowship_cbr_1.jpg
+original_url: https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/09/the-lord-of-the-rings.jpg
+artist: unknown
+license_or_notes: Copyrighted fan art — private use only
+date_downloaded: 2026-12-05
+credit_line: "Source: https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/09/the-lord-of-the-rings.jpg"
+
+saved_filename: gfx/art/private_assets/lotr_amazon_1.jpg
+original_url: https://m.media-amazon.com/images/I/71CQXh0jNIL._AC_UF1000,1000_QL80_.jpg
+artist: unknown
+license_or_notes: Copyrighted fan art / product photography — private use only
+date_downloaded: 2026-12-05
+credit_line: "Source: https://m.media-amazon.com/images/I/71CQXh0jNIL._AC_UF1000,1000_QL80_.jpg"
+
+saved_filename: gfx/art/private_assets/licensedstudio_fellowship.jpg
+original_url: https://www.licensedstudioart.com/cdn/shop/files/tttcanvas.jpg?v=1695356174
+artist: unknown
+license_or_notes: Licensed studio product image — private use only
+date_downloaded: 2026-12-05
+credit_line: "Source: https://www.licensedstudioart.com/cdn/shop/files/tttcanvas.jpg?v=1695356174"
+
+saved_filename: gfx/art/private_assets/arwen_undomiel_group.jpg
+original_url: http://www.arwen-undomiel.com/site/arwen-undomiel-lord-of-the-rings.jpg
+artist: various (see original page)
+license_or_notes: Fan art collection (various artists). Private use only.
+date_downloaded: 2026-12-05
+credit_line: "Source: http://www.arwen-undomiel.com/fan_art3.html"
+
+saved_filename: gfx/art/private_assets/lotrarts_slide01.jpg
+original_url: https://www.lotrarts.com/wp-content/uploads/slide-01.jpg
+artist: lotrarts (various artists)
+license_or_notes: Fan art gallery image — private use only
+date_downloaded: 2026-12-05
+credit_line: "Source: https://www.lotrarts.com/cards/by-character"
+
+saved_filename: gfx/art/private_assets/legolas_giancola.jpg
+original_url: https://static.wikia.nocookie.net/lotr/images/b/be/Legolas%2C_Giancola.jpg/revision/latest/scale-to-width-down/1200?cb=20231003014314
+artist: Giancola (site credit)
+license_or_notes: Fan art / wiki-hosted image — private use only
+date_downloaded: 2026-12-05
+credit_line: "Source: https://lotr.fandom.com/wiki/Legolas"

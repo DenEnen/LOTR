@@ -1,0 +1,82 @@
+# LOTROtherCountries.txt - multiple prototype country entries in one file
+
+ROH = {
+    name = "Rohan"
+    government = monarchy
+    culture = rohirric
+    capital = 1205
+    ruler = { name = "Thengel" dynasty = "House of Eorl" }
+}
+
+ARN = {
+    name = "Arnor"
+    government = monarchy
+    culture = dunedain
+    capital = 1103
+    ruler = { name = "Aranond" dynasty = "Line of Isildur" }
+}
+
+NUM = {
+    name = "N\u00famenor"
+    government = monarchy
+    culture = numenorean
+    capital = 1201
+    ruler = { name = "Tar-Meneldur" dynasty = "House of the Kings" }
+}
+
+RIV = {
+    name = "Rivendell"
+    government = theocratic
+    culture = sindar
+    capital = 1305
+    ruler = { name = "Elrond" dynasty = "Half-elven" }
+}
+
+LOR = {
+    name = "Lothl\u00f3rien"
+    government = theocratic
+    culture = silvan
+    capital = 1306
+    ruler = { name = "Galadriel" dynasty = "Lady of the Wood" }
+}
+
+ISG = {
+    name = "Isengard"
+    government = feudal
+    culture = dunedain
+    capital = 1401
+    ruler = { name = "Saruman" dynasty = "White Council" }
+}
+
+HOB = {
+    name = "The Shire"
+    government = county
+    culture = hobbit
+    capital = 1501
+    ruler = { name = "Thain" dynasty = "Took" }
+}
+
+DWR = {
+    name = "Dwarrowdelf"
+    government = monarchy
+    culture = dwarvish
+    capital = 1601
+    ruler = { name = "Thorin" dynasty = "Durin" }
+}
+
+HAR = {
+    name = "Harad"
+    government = tribal
+    culture = haradrim
+    capital = 1701
+}
+
+EAS = {
+    name = "Easterlings"
+    government = tribal
+    culture = easterling
+    capital = 1801
+}
+
+# These entries are intentionally minimal; more complete history and start-era data
+# (units, buildings, armies, tech levels) will be added during subsequent iterations.

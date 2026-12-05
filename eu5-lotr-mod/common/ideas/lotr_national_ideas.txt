@@ -1,0 +1,20 @@
+# lotr_national_ideas.txt - prototype national ideas
+
+GONDOR_IDEAS = {
+    bonus = {
+        prestige = 0.05
+        fort_defense = 0.10
+        army_morale = 0.10
+    }
+    # localization: GONDOR_IDEAS_NAME, GONDOR_IDEAS_DESC
+}
+
+MORDOR_IDEAS = {
+    bonus = {
+        army_size = 0.15
+        recruitment_speed = 0.10
+        morale_penalty_for_enemies = 0.05
+    }
+}
+
+# These are prototypes - exact syntax for national ideas will be adapted to EU5's format.
