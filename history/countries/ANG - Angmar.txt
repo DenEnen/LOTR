@@ -1,0 +1,15 @@
+# ANG - Angmar history (prototype)
+# Country tag: ANG (Angmar, Witch-king's realm)
+
+ANG = {
+    name = "Angmar"
+    government = despotism
+    culture = angmar
+    capital = 1567
+    ruler = {
+        name = "The Witch-king"
+        dynasty = "Nazgul"
+        portrait = "GFX_portrait_ANG"
+    }
+    # Prototype: begins as a fractured polity that rises in the north.
+}

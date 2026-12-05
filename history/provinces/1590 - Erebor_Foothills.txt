@@ -1,0 +1,7 @@
+# 1590 - Erebor Foothills
+1590 = {
+    owner = DWR
+    controller = DWR
+    culture = dwarvish
+    add_core = DWR
+}

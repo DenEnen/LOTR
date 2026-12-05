@@ -1,0 +1,56 @@
+# lotr_first_fourth_age_expansions.txt
+# Additional First Age and Fourth Age content
+
+lotr.8040 = {
+    # After the Kinslaying consequences (First Age narrative)
+    id = lotr.8040
+    title = lotr.8040.t
+    desc = lotr.8040.d
+    trigger = {
+        has_global_flag = lotr_kinslaying_occurred
+        NOT = { has_global_flag = lotr_kinslaying_aftermath }
+    }
+    immediate = {
+        set_global_flag = lotr_kinslaying_aftermath
+        add_country_modifier = { who = RIV modifier = lotr_history_note_days days = 36500 }
+        add_country_modifier = { who = LOR modifier = lotr_history_note_days days = 36500 }
+        add_prestige = -0.05
+    }
+}
+
+lotr.9040 = {
+    # Post-Ring Reconstruction (Fourth Age): rebuilding Gondor and Arnor
+    id = lotr.9040
+    title = lotr.9040.t
+    desc = lotr.9040.d
+    trigger = {
+        has_global_flag = lotr_ring_destroyed
+        NOT = { has_global_flag = lotr_reconstruction_started }
+    }
+    immediate = {
+        set_global_flag = lotr_reconstruction_started
+        add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+        add_country_modifier = { who = ARN modifier = age_of_men_benefit days = 36500 }
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 36500 }
+    }
+    option = {
+        name = lotr.9040.a
+        ai_chance = { factor = 1 }
+        immediate = {
+            # Strong-handed restoration: faster recovery but unrest
+            add_country_modifier = { who = GON modifier = lotr_history_note_days days = 36500 }
+            add_prestige = 0.10
+        }
+    }
+    option = {
+        name = lotr.9040.b
+        ai_chance = { factor = 1 }
+        immediate = {
+            # Council-led restoration: slower but stable
+            add_country_modifier = { who = GON modifier = lotr_history_note_days days = 36500 }
+            add_prestige = 0.05
+        }
+    }
+}
+
+# End of First/Fourth Age expansions

@@ -68,4 +68,58 @@ country_modifier = {
     tooltip = lotr_refugee_settlement_desc
   }
 
+  numenor_pride = {
+    icon = shield
+    modifier = {
+      naval_power = 0.20
+      trade_income = 0.10
+    }
+    tooltip = lotr_numenor_pride_desc
+  }
+
+  elven_ring_boon = {
+    icon = crown
+    modifier = {
+      army_size = 0.10
+      diplomatic_reputation = 0.10
+    }
+    tooltip = lotr_elven_ring_boon_desc
+  }
+
+  last_alliance_member = {
+    icon = alliance
+    modifier = {
+      army_size = 0.15
+      prestige = 0.10
+    }
+    tooltip = lotr_last_alliance_member_desc
+  }
+
+  arnor_fragmented = {
+    icon = chaos
+    modifier = {
+      unrest = 2
+      national_manpower = -0.05
+    }
+    tooltip = lotr_arnor_fragmented_desc
+  }
+
+  rohan_founded = {
+    icon = horse
+    modifier = {
+      cavalry_bonus = 0.20
+      manpower = 0.10
+    }
+    tooltip = lotr_rohan_founded_desc
+  }
+
+  erebor_restored = {
+    icon = mine
+    modifier = {
+      production_income = 0.15
+      recruitment_speed = 0.10
+    }
+    tooltip = lotr_erebor_restored_desc
+  }
+
 }

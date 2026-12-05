@@ -1,0 +1,111 @@
+# lotr_second_age_events.txt
+# Substantial Second Age events with triggers, choices and consequences
+
+lotr.2100 = {
+    # Founding of Numenor (Second Age 1)
+    id = lotr.2100
+    title = lotr.2100.t
+    desc = lotr.2100.d
+    trigger = {
+        date = { year = 1 month = 1 day = 1 }
+        NOT = { has_global_flag = numenor_founded }
+    }
+    immediate = {
+        set_global_flag = numenor_founded
+        add_country_modifier = { who = NUM modifier = numenor_pride days = 36500 }
+        add_country_modifier = { who = NUM modifier = lotr_history_note_days days = 36500 }
+    }
+}
+
+lotr.2110 = {
+    # Sauron first rises in Middle-earth (approx. SA 1000)
+    id = lotr.2110
+    title = lotr.2110.t
+    desc = lotr.2110.d
+    trigger = {
+        date = { year = 1000 month = 1 day = 1 }
+        NOT = { has_global_flag = sauron_first_rise }
+    }
+    immediate = {
+        set_global_flag = sauron_first_rise
+        add_country_modifier = { who = MOR modifier = mordor_ring_influence days = 36500 }
+        # Mordor becomes dangerous: small immediate unrest effect to surrounding realms
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 36500 }
+    }
+}
+
+lotr.2120 = {
+    # Annatar deceives Elves and Rings are forged (culminates in lotr.1000)
+    id = lotr.2120
+    title = lotr.2120.t
+    desc = lotr.2120.d
+    trigger = {
+        date = { year = 1590 month = 6 day = 1 }
+        has_global_flag = lotr_ring_forged
+        NOT = { has_global_flag = annatar_deception_handled }
+    }
+    is_triggered_only = no
+    immediate = {
+        set_global_flag = annatar_deception_handled
+    }
+    option = {
+        name = lotr.2120.a
+        ai_chance = { factor = 1 }
+        # Elves accept gifts: benefits and latent risk
+        immediate = {
+            add_country_modifier = { who = RIV modifier = elven_ring_boon days = 36500 }
+            add_country_modifier = { who = LOR modifier = elven_ring_boon days = 36500 }
+            add_country_modifier = { who = RIV modifier = lotr_history_note_days days = 36500 }
+        }
+    }
+    option = {
+        name = lotr.2120.b
+        ai_chance = { factor = 1 }
+        # Elves refuse gifts: maintain purity but lose some advantages
+        immediate = {
+            add_country_modifier = { who = RIV modifier = lotr_history_note_days days = 36500 }
+            add_prestige = -0.05
+        }
+    }
+}
+
+lotr.2130 = {
+    # The Last Alliance forms and strikes against Sauron (SA 3434)
+    id = lotr.2130
+    title = lotr.2130.t
+    desc = lotr.2130.d
+    trigger = {
+        date = { year = 3434 month = 1 day = 1 }
+        NOT = { has_global_flag = lotr_last_alliance_done }
+    }
+    immediate = {
+        set_global_flag = lotr_last_alliance_done
+        # Present the realm with a choice to join the alliance or abstain.
+    }
+    option = {
+        name = lotr.2130.a
+        ai_chance = { factor = 1 }
+        # Join the Last Alliance: immediate benefits for participants
+        immediate = {
+            add_country_modifier = { who = GON modifier = last_alliance_member days = 36500 }
+            add_country_modifier = { who = ARN modifier = last_alliance_member days = 36500 }
+            add_country_modifier = { who = RIV modifier = last_alliance_member days = 36500 }
+            set_global_flag = lotr_last_alliance_success
+            # Success consequences: Sauron is challenged and his hold weakens
+            remove_country_modifier = { who = MOR modifier = mordor_ring_influence }
+            add_country_modifier = { who = GON modifier = lotr_history_note_days days = 36500 }
+        }
+    }
+    option = {
+        name = lotr.2130.b
+        ai_chance = { factor = 1 }
+        # Abstain: immediate political fallout
+        immediate = {
+            set_global_flag = lotr_last_alliance_failed
+            add_country_modifier = { who = GON modifier = lotr_history_note_days days = 36500 }
+            add_country_modifier = { who = ARN modifier = arnor_fragmented days = 36500 }
+        }
+    }
+}
+
+# End of Second Age events
