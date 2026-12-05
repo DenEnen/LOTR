@@ -90,3 +90,27 @@ l_english:
   lotr.6020.d: "A titanic battle near Minas Tirith shakes the fate of kingdoms."
   lotr.6030.t: "Sauron is Defeated"
   lotr.6030.d: "With the Ring destroyed, the Dark Lord's power collapses."
+  # Refugee events and modifiers
+  lotr.refugees_1201.t: "Numenorean Refugees Land in Gondor"
+  lotr.refugees_1201.d: "Survivors of the Downfall of N\u00famenor are landed in neighbouring realms."
+  lotr.refugees_1202.t: "Numenorean Refugees Seek Shelter"
+  lotr.refugees_1202.d: "Refugees wash ashore, seeking new homes in the West."
+  lotr.refugees_1203.t: "Refugee Influx"
+  lotr.refugees_1203.d: "A wave of refugees arrives, straining local resources."
+
+  lotr.refugees_1301.t: "Refugees of Beleriand"
+  lotr.refugees_1301.d: "The drowning of Beleriand sends survivors east to safer shores."
+  lotr.refugees_1302.t: "Refugees Flee the Sea"
+  lotr.refugees_1302.d: "Survivors flee inland, arriving in Elven havens."
+  lotr.refugees_1303.t: "Beleriand Survivors Arrive"
+  lotr.refugees_1303.d: "Small communities of survivors arrive at Lindon and Rivendell."
+  lotr.refugees_1304.t: "Exiles from Beleriand"
+  lotr.refugees_1304.d: "Exiles tell tales of sunk lands and lost kin."
+
+  lotr.4010.t: "After the Downfall of N\u00famenor"
+  lotr.4010.d: "The sea has reclaimed Númenor. The rulers of the West must decide whether to take survivors in."
+  lotr.4010.a: "Accept survivors and resettle"
+  lotr.4010.b: "Turn away and abandon hope"
+
+  lotr_prov_refugee_desc: "Refugee settlement — temporary boost to manpower and tax, with social strain."
+  lotr_refugee_settlement_desc: "Hosting refugees. Temporary manpower and prestige gains for your realm."

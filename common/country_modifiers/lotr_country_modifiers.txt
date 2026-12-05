@@ -59,4 +59,13 @@ country_modifier = {
     }
     tooltip = lotr_history_note_desc
   }
+  refugee_settlement = {
+    icon = migrant
+    modifier = {
+      national_manpower = 0.05
+      prestige = 0.05
+    }
+    tooltip = lotr_refugee_settlement_desc
+  }
+
 }

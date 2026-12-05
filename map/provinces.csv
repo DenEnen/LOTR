@@ -77,3 +77,5 @@ ProvinceID,Name,Owner,Culture,Terrain,Latitude,Longitude
 1558,Gundabad,DWR,dwarvish,mountain,36.80,0.20
 1559,Umbar_Haven,UMB,haradrim,coast,34.40,-1.60
 1560,Harondor_Shores,HAR,haradrim,coast,33.55,-2.45
+1305,Rivendell,RIV,sindar,forest,35.40,-1.40
+1306,Lothlorien,LOR,silvan,forest,45.50,-5.40

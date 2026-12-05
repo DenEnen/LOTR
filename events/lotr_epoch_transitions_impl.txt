@@ -21,7 +21,7 @@ lotr.4000 = {
 
         # Create refugee scatter events (prototype); actual implementation should
         # choose nearest friendly provinces and give them population/immigration modifiers.
-        # trigger_event = { id = lotr.4010 }
+        trigger_event = { id = lotr.4010 }
     }
 }
 

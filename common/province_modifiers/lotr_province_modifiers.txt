@@ -11,4 +11,17 @@ province_modifier = {
     # Localisation key (defined in localisation files)
     tooltip = lotr_prov_sunken_desc
   }
+
+  prov_refugee = {
+    # Province modifier applied to refugee-settlement provinces.
+    icon = migrant
+    potential = {}
+    is_sea = no
+    manpower = 0.10
+    tax = 0.10
+    building_slots = 1
+    tooltip = lotr_prov_refugee_desc
+  }
 }
+
+

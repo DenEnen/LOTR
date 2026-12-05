@@ -8,6 +8,7 @@ lotr.sink_1201 = {
     is_triggered_only = yes
     immediate = {
         add_province_modifier = { province = 1201 modifier = prov_sunken days = -1 }
+        trigger_event = { id = lotr.refugees_1201 }
     }
 }
 
@@ -18,6 +19,7 @@ lotr.sink_1202 = {
     is_triggered_only = yes
     immediate = {
         add_province_modifier = { province = 1202 modifier = prov_sunken days = -1 }
+        trigger_event = { id = lotr.refugees_1202 }
     }
 }
 
@@ -28,6 +30,7 @@ lotr.sink_1203 = {
     is_triggered_only = yes
     immediate = {
         add_province_modifier = { province = 1203 modifier = prov_sunken days = -1 }
+        trigger_event = { id = lotr.refugees_1203 }
     }
 }
 
@@ -38,6 +41,7 @@ lotr.sink_1301 = {
     is_triggered_only = yes
     immediate = {
         add_province_modifier = { province = 1301 modifier = prov_sunken days = -1 }
+        trigger_event = { id = lotr.refugees_1301 }
     }
 }
 
@@ -48,6 +52,7 @@ lotr.sink_1302 = {
     is_triggered_only = yes
     immediate = {
         add_province_modifier = { province = 1302 modifier = prov_sunken days = -1 }
+        trigger_event = { id = lotr.refugees_1302 }
     }
 }
 
@@ -58,6 +63,7 @@ lotr.sink_1303 = {
     is_triggered_only = yes
     immediate = {
         add_province_modifier = { province = 1303 modifier = prov_sunken days = -1 }
+        trigger_event = { id = lotr.refugees_1303 }
     }
 }
 
@@ -68,5 +74,6 @@ lotr.sink_1304 = {
     is_triggered_only = yes
     immediate = {
         add_province_modifier = { province = 1304 modifier = prov_sunken days = -1 }
+        trigger_event = { id = lotr.refugees_1304 }
     }
 }
