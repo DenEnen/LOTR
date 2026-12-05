@@ -1,0 +1,100 @@
+# lotr_fellowship_quests.txt
+# Multi-step Fellowship quest chain from Rivendell to Mount Doom.
+
+lotr.8200 = {
+	id = lotr.8200
+	title = lotr.8200.t
+	desc = lotr.8200.d
+	is_triggered_only = yes
+	option = {
+		name = lotr.8200.a
+		set_global_flag = lotr_fellowship_moria_route
+		trigger_event = { id = lotr.8201 days = 30 }
+	}
+	option = {
+		name = lotr.8200.b
+		set_global_flag = lotr_fellowship_gap_route
+		trigger_event = { id = lotr.8202 days = 30 }
+	}
+}
+
+lotr.8201 = {
+	id = lotr.8201
+	title = lotr.8201.t
+	desc = lotr.8201.d
+	is_triggered_only = yes
+	option = {
+		name = lotr.8201.a
+		add_prestige = -0.05
+		trigger_event = { id = lotr.8202 days = 20 }
+	}
+}
+
+lotr.8202 = {
+	id = lotr.8202
+	title = lotr.8202.t
+	desc = lotr.8202.d
+	is_triggered_only = yes
+	option = {
+		name = lotr.8202.a
+		add_country_modifier = { who = LOR modifier = elven_ring_boon days = 3650 }
+		trigger_event = { id = lotr.8203 days = 25 }
+	}
+}
+
+lotr.8203 = {
+	id = lotr.8203
+	title = lotr.8203.t
+	desc = lotr.8203.d
+	is_triggered_only = yes
+	option = {
+		name = lotr.8203.a
+		set_global_flag = lotr_fellowship_split
+		trigger_event = { id = lotr.8204 days = 20 }
+	}
+	option = {
+		name = lotr.8203.b
+		add_country_modifier = { who = GON modifier = fellowship_broken days = 3650 }
+		trigger_event = { id = lotr.8204 days = 20 }
+	}
+}
+
+lotr.8204 = {
+	id = lotr.8204
+	title = lotr.8204.t
+	desc = lotr.8204.d
+	is_triggered_only = yes
+	option = {
+		name = lotr.8204.a
+		add_country_modifier = { who = ROH modifier = rohan_founded days = 3650 }
+		trigger_event = { id = lotr.8205 days = 20 }
+	}
+}
+
+lotr.8205 = {
+	id = lotr.8205
+	title = lotr.8205.t
+	desc = lotr.8205.d
+	is_triggered_only = yes
+	option = {
+		name = lotr.8205.a
+		trigger_event = { id = lotr.8206 days = 15 }
+	}
+}
+
+lotr.8206 = {
+	id = lotr.8206
+	title = lotr.8206.t
+	desc = lotr.8206.d
+	is_triggered_only = yes
+	option = {
+		name = lotr.8206.a
+		set_global_flag = one_ring_destroyed
+		run_scripted_effect = { id = lotr.clear_all_ring_modifiers }
+		run_scripted_effect = { id = lotr.on_ring_destroyed }
+	}
+	option = {
+		name = lotr.8206.b
+		add_country_modifier = { who = GON modifier = ring_bearer_failed_destroy days = 36500 }
+	}
+}
