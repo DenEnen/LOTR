@@ -1,0 +1,23 @@
+# lotr_religions.txt
+# Spiritual traditions and cults of Arda.
+
+free_peoples_faiths = {
+	eru_iluvatar = {
+		color = { 0.90 0.85 0.55 }
+	}
+	valar_reverence = {
+		color = { 0.40 0.70 0.90 }
+	}
+	mahal_tradition = {
+		color = { 0.65 0.50 0.35 }
+	}
+}
+
+shadow_faiths = {
+	melkor_cult = {
+		color = { 0.30 0.10 0.10 }
+	}
+	shadow_worship = {
+		color = { 0.20 0.05 0.05 }
+	}
+}
