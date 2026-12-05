@@ -1,0 +1,67 @@
+# lotr_first_age_expanded.txt
+# More First Age events with canonical flavour and gameplay consequences
+
+lotr.8050 = {
+    id = lotr.8050
+    title = lotr.8050.t
+    desc = lotr.8050.d
+    trigger = {
+        NOT = { has_global_flag = lotr_elves_awakening }
+    }
+    immediate = {
+        set_global_flag = lotr_elves_awakening
+        # Grant a long narrative modifier to known Elven realms
+        add_country_modifier = { who = RIV modifier = elven_ring_boon days = 36500 }
+        add_country_modifier = { who = LOR modifier = elven_ring_boon days = 36500 }
+        add_country_modifier = { who = LIN modifier = elven_ring_boon days = 36500 }
+    }
+}
+
+lotr.8060 = {
+    id = lotr.8060
+    title = lotr.8060.t
+    desc = lotr.8060.d
+    trigger = {
+        has_global_flag = lotr_elves_awakening
+        NOT = { has_global_flag = lotr_silmarils_forged }
+    }
+    immediate = {
+        # The making of the Silmarils (narrative): grants Elves a lasting cultural prestige
+        set_global_flag = lotr_silmarils_forged
+        add_country_modifier = { who = RIV modifier = lotr_history_note_days days = 36500 }
+        add_country_modifier = { who = LOR modifier = lotr_history_note_days days = 36500 }
+    }
+}
+
+lotr.8070 = {
+    id = lotr.8070
+    title = lotr.8070.t
+    desc = lotr.8070.d
+    trigger = {
+        NOT = { has_global_flag = lotr_war_of_wrath_prepared }
+    }
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_war_of_wrath_prepared
+        # This event is typically triggered by powerful failures against Morgoth.
+        # We initiate the sinking of Beleriand via lotr.5000
+        trigger_event = { id = lotr.5000 }
+    }
+}
+
+# Trigger immediate consequences when Beleriand sinks: refugees and loss of provinces.
+lotr.5010 = {
+    id = lotr.5010
+    title = lotr.5010.t
+    desc = lotr.5010.d
+    is_triggered_only = yes
+    immediate = {
+        # When Beleriand sinks, mark coastal provinces as sunken and spawn refugees
+        trigger_event = { id = lotr.sink_1301 }
+        trigger_event = { id = lotr.sink_1302 }
+        trigger_event = { id = lotr.sink_1303 }
+        trigger_event = { id = lotr.sink_1304 }
+        # Send refugees to Lindon and Rivendell
+        trigger_event = { id = lotr.refugees_1301 }
+    }
+}

@@ -1,0 +1,7 @@
+# 1745 - Wooded Hollow (Lothlorien)
+1745 = {
+    owner = LOR
+    controller = LOR
+    culture = silvan
+    add_core = LOR
+}

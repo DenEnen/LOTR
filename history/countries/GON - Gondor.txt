@@ -1,0 +1,17 @@
+# GON - Gondor history (prototype)
+# Minimal starting data for Gondor for the prototype build.
+
+GON = {
+    name = "Gondor"
+    government = monarchy
+    culture = dunedain
+    capital = 1102
+    # Prototype ruler block
+    ruler = {
+        name = "Eldamir"
+        dynasty = "House of Anarion"
+        monarch = yes
+        portrait = "GFX_portrait_GON"
+    }
+    # placeholder starting modifiers and tech
+}

@@ -1,0 +1,6 @@
+Packaging mod (including private assets) using tools/build_zip_py.py...
+/workspace/project/LOTR/tools/build_zip_py.py:21: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  date_tag = datetime.utcnow().strftime('%Y%m%d')
+Creating /workspace/project/eu5-lotr-mod-with-private-20261205.zip (include_private=True)
+Zip created: /workspace/project/eu5-lotr-mod-with-private-20261205.zip
+No zip created. Check tools/build_zip_py.py output.

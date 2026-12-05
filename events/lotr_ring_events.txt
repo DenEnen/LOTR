@@ -1,0 +1,137 @@
+# lotr_ring_events.txt
+# Detailed One Ring lifecycle events (prototype EU5-style syntax)
+# NOTE: This file uses Paradox-style event formatting. Some engine-specific
+# commands are annotated and may require small adjustments when testing in EU5.
+
+lotr.1000 = {
+    # The One Ring is Forged (Second Age 1600)
+    id = lotr.1000
+    title = lotr.1000.t
+    desc = lotr.1000.d
+    trigger = {
+        # Trigger at the canonical Second Age year 1600
+        date = { year = 1600 month = 1 day = 1 }
+        NOT = { has_global_flag = lotr_ring_forged }
+    }
+    immediate = {
+        set_global_flag = lotr_ring_forged
+        set_global_value = { name = lotr_one_ring_state value = 1 } # 1 = forged, 2 = assigned, 3 = destroyed
+        # log for debugging
+        add_country_modifier = { modifier = lotr_history_note_days days = 36500 }
+    }
+}
+
+lotr.1100 = {
+    # The One Ring is Taken at the end of the Second Age (Isildur)
+    id = lotr.1100
+    title = lotr.1100.t
+    desc = lotr.1100.d
+    trigger = {
+        date = { year = 3441 month = 6 day = 1 }
+        has_global_flag = lotr_ring_forged
+        NOT = { has_global_flag = lotr_ring_assigned }
+    }
+    immediate = {
+        set_global_flag = lotr_ring_assigned
+        set_global_value = { name = lotr_one_ring_state value = 2 }
+        # Assign the Ring to Isildur (helper scripted effect applies modifiers safely)
+        run_scripted_effect = { id = lotr.assign_ring_helper who = ISL province = 1103 }
+    }
+}
+
+lotr.1200 = {
+    # The Ring whispers: periodic corruption tick (runs yearly).
+    id = lotr.1200
+    title = lotr.1200.t
+    desc = lotr.1200.d
+    trigger = {
+        has_global_flag = lotr_ring_assigned
+    }
+    mean_time_to_happen = { months = 12 }
+    immediate = {
+        # Apply the yearly corruption effects via the scripted effect which loops safely
+        run_scripted_effect = { id = lotr.apply_ring_corruption_yearly }
+    }
+}
+
+lotr.1210 = {
+    # Internal helper: apply corruption to the ring-holder (called by lotr.1200)
+    id = lotr.1210
+    title = lotr.1210.t
+    desc = lotr.1210.d
+    is_triggered_only = yes
+    immediate = {
+        # Attempt to find the holder country tag stored as a global string and apply modifier
+        # NOTE: Many Paradox games don't provide direct string->tag mapping in events; adapt
+        # the following to use numeric country IDs or character attachments if needed.
+        add_country_modifier = { modifier = ring_corruption days = 365 }
+        # Increase unrest / stability pressure on holder
+        add_stability = -1
+        # Generate a flavour event for the holder
+        # trigger_event = { id = lotr.1220 }
+    }
+}
+
+lotr.1220 = {
+    # Ring bearer tempted (flavour event)
+    id = lotr.1220
+    title = lotr.1220.t
+    desc = lotr.1220.d
+    is_triggered_only = yes
+    immediate = {
+        # Player-facing flavour: small prestige loss and chance to attempt a destructive quest
+        add_prestige = -0.05
+    }
+}
+
+lotr.3000 = {
+    # Mount Doom: Attempt to destroy the One Ring
+    id = lotr.3000
+    title = lotr.3000.t
+    desc = lotr.3000.d
+    trigger = {
+        has_global_flag = lotr_ring_assigned
+        # require the ring to be present in the Mount Doom province (1001 in sample map)
+        # Using a placeholder test: ring_holder_province must equal 1001
+        # This requires us to maintain ring_holder_province on assignment.
+        has_global_value = { name = lotr_ring_holder_province value = 1001 }
+    }
+    immediate = {
+        # Present an urgent decision to the holder: attempt to destroy or keep
+    }
+    option = {
+        name = lotr.3000.a # Attempt to destroy
+        ai_chance = { factor = 1 }
+        # resolution: chance of success influenced by holder's traits and random
+        # For prototype use deterministic path: succeed if another global flag set (e.g., fellowship_succeeded)
+        if = {
+            limit = { has_global_flag = lotr_fellowship_success }
+            immediate = {
+                set_global_flag = lotr_ring_destroyed
+                set_global_value = { name = lotr_one_ring_state value = 3 }
+                # Clear ring modifiers globally and grant Age of Men benefit to main kingdoms
+                run_scripted_effect = { id = lotr.clear_ring_modifiers_from_all }
+                add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+                add_country_modifier = { who = ARN modifier = age_of_men_benefit days = 36500 }
+            }
+        }
+        else = {
+            immediate = {
+                # Failure / keep the ring
+                add_country_modifier = { modifier = ring_bearer_failed_destroy days = 3650 }
+            }
+        }
+    }
+    option = {
+        name = lotr.3000.b # Refuse / keep the Ring
+        ai_chance = { factor = 1 }
+        immediate = {
+            add_country_modifier = { modifier = ring_bearer_keep days = 3650 }
+        }
+    }
+}
+
+# The 'run_scripted_effect' referenced above will be defined in common/scripted_effects
+# (lotr.on_ring_destroyed). It handles global consequences (Mordor collapse, bonuses to Free Peoples).
+
+# End of ring events file.

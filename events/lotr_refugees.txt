@@ -1,0 +1,117 @@
+# lotr_refugees.txt
+# Events that handle refugee flows after provinces sink.
+
+# Refugees from Numenor (prototype): move to Gondor/Anorien area
+lotr.refugees_1201 = {
+    id = lotr.refugees_1201
+    title = lotr.refugees_1201.t
+    desc = lotr.refugees_1201.d
+    is_triggered_only = yes
+    immediate = {
+        # Mark destination provinces with refugee modifier
+        add_province_modifier = { province = 1532 modifier = prov_refugee days = 3650 }
+        add_province_modifier = { province = 1533 modifier = prov_refugee days = 3650 }
+        add_province_modifier = { province = 1102 modifier = prov_refugee days = 3650 }
+        # Give Gondor a refugee settlement modifier (story + small manpower boost)
+        add_country_modifier = { who = GON modifier = refugee_settlement days = 3650 }
+    }
+}
+
+lotr.refugees_1202 = {
+    id = lotr.refugees_1202
+    title = lotr.refugees_1202.t
+    desc = lotr.refugees_1202.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { province = 1532 modifier = prov_refugee days = 3650 }
+        add_province_modifier = { province = 1533 modifier = prov_refugee days = 3650 }
+        add_country_modifier = { who = GON modifier = refugee_settlement days = 3650 }
+    }
+}
+
+lotr.refugees_1203 = {
+    id = lotr.refugees_1203
+    title = lotr.refugees_1203.t
+    desc = lotr.refugees_1203.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { province = 1532 modifier = prov_refugee days = 3650 }
+        add_country_modifier = { who = GON modifier = refugee_settlement days = 3650 }
+    }
+}
+
+# Refugees from Beleriand (War of Wrath): small islands and Lindon/Rivendell
+lotr.refugees_1301 = {
+    id = lotr.refugees_1301
+    title = lotr.refugees_1301.t
+    desc = lotr.refugees_1301.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { province = 1521 modifier = prov_refugee days = 3650 }
+        add_province_modifier = { province = 1305 modifier = prov_refugee days = 3650 }
+        add_country_modifier = { who = RIV modifier = refugee_settlement days = 3650 }
+    }
+}
+
+lotr.refugees_1302 = {
+    id = lotr.refugees_1302
+    title = lotr.refugees_1302.t
+    desc = lotr.refugees_1302.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { province = 1305 modifier = prov_refugee days = 3650 }
+        add_country_modifier = { who = RIV modifier = refugee_settlement days = 3650 }
+    }
+}
+
+lotr.refugees_1303 = {
+    id = lotr.refugees_1303
+    title = lotr.refugees_1303.t
+    desc = lotr.refugees_1303.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { province = 1521 modifier = prov_refugee days = 3650 }
+        add_country_modifier = { who = RIV modifier = refugee_settlement days = 3650 }
+    }
+}
+
+lotr.refugees_1304 = {
+    id = lotr.refugees_1304
+    title = lotr.refugees_1304.t
+    desc = lotr.refugees_1304.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { province = 1521 modifier = prov_refugee days = 3650 }
+        add_country_modifier = { who = RIV modifier = refugee_settlement days = 3650 }
+    }
+}
+
+# Decision event after the Downfall of Númenor offering a branching outcome
+lotr.4010 = {
+    id = lotr.4010
+    title = lotr.4010.t
+    desc = lotr.4010.d
+    is_triggered_only = yes
+    immediate = {
+        # present choices: accept survivors or leave them
+    }
+    option = {
+        name = lotr.4010.a
+        ai_chance = { factor = 1 }
+        immediate = {
+            # Accept survivors: Gondor and Arnor gain refugee settlement modifiers
+            add_country_modifier = { who = GON modifier = refugee_settlement days = 36500 }
+            add_country_modifier = { who = ARN modifier = refugee_settlement days = 36500 }
+            # mark flag for survivors
+            set_global_flag = numenor_survivors_resettled
+        }
+    }
+    option = {
+        name = lotr.4010.b
+        ai_chance = { factor = 1 }
+        immediate = {
+            # Refuse rescue: set flag, fewer survivors
+            set_global_flag = numenor_survivors_lost
+        }
+    }
+}

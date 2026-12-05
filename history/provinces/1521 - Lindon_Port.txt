@@ -1,0 +1,7 @@
+# 1521 - Lindon Port
+1521 = {
+    owner = LIN
+    controller = LIN
+    culture = elven
+    add_core = LIN
+}

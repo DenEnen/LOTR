@@ -1,0 +1,30 @@
+# lotr_cultures.txt
+# Culture groups and cultures across Middle-earth and Beleriand.
+
+elven_group = {
+	noldor = { primary = RIV }
+	sindar = { primary = LIN }
+	silvan = { primary = LOR }
+	vanyar = { primary = LIN }
+}
+
+dwarven_group = {
+	dwarvish = { primary = DWR }
+	khazad = { primary = DWR }
+}
+
+men_group = {
+	numenorean = { primary = NUM }
+	dunedain = { primary = GON }
+	rohirric = { primary = ROH }
+	haradrim = { primary = HAR }
+	easterling = { primary = EAS }
+}
+
+hobbit_group = {
+	hobbit = { primary = HOB }
+}
+
+shadow_group = {
+	orcish = { primary = MOR }
+}

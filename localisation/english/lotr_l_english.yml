@@ -1,0 +1,20 @@
+l_english:
+  lotr.1000.t: "The One Ring is Forged"
+  lotr.1000.d: "In the fires of Mount Doom Sauron forges the One Ring."
+
+  lotr.1100.t: "A Ring is Found"
+  lotr.1100.d: "A ring of great power has entered the world. Beware its influence."
+
+  lotr.1200.t: "The Ring's Whisper"
+  lotr.1200.d: "The bearer of the One Ring grows haunted by its power."
+
+  lotr.3000.t: "Mount Doom: The End"
+  lotr.3000.d: "The One Ring is destroyed in the fires of Orodruin. The shadow fades."
+
+  lotr.4000.t: "The Downfall of Numenor"
+  lotr.4000.d: "The island of Numenor is drowned beneath the sea, scattering her people."
+
+  lotr.5000.t: "The War of Wrath"
+  lotr.5000.d: "The massive final war of the First Age ends and Beleriand sinks."
+
+  lotr_prov_sunken_desc: "This province has been submerged by cataclysmic events and is impassable."

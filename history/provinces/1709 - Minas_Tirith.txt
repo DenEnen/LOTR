@@ -1,0 +1,7 @@
+# 1709 - Minas Tirith
+1709 = {
+    owner = GON
+    controller = GON
+    culture = men
+    add_core = GON
+}

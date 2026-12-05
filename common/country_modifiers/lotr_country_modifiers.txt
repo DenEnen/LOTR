@@ -1,0 +1,197 @@
+country_modifier = {
+  ring_corruption = {
+    icon = intrigue
+    modifier = {
+      global_tax = -0.05
+      army_morale = -0.05
+    }
+    tooltip = lotr_ring_corruption_desc
+  }
+
+  lotr_ring_holder_bonus = {
+    icon = prestige
+    modifier = {
+      prestige = 0.10
+    }
+    tooltip = lotr_ring_holder_bonus_desc
+  }
+
+  mordor_ring_influence = {
+    icon = war
+    modifier = {
+      army_size = 0.20
+      recruitment_speed = 0.10
+    }
+    tooltip = lotr_mordor_ring_influence_desc
+  }
+
+  age_of_men_benefit = {
+    icon = liberty
+    modifier = {
+      national_manpower = 0.15
+      diplomatic_reputation = 0.05
+    }
+    tooltip = lotr_age_of_men_desc
+  }
+
+  ring_bearer_keep = {
+    icon = crown
+    modifier = {
+      stability = -1
+      prestige = 0.05
+    }
+    tooltip = lotr_bearer_keep_desc
+  }
+
+  ring_bearer_failed_destroy = {
+    icon = harm
+    modifier = {
+      unrest = 2
+      prestige = -0.10
+    }
+    tooltip = lotr_bearer_failed_desc
+  }
+
+  lotr_history_note_days = {
+    icon = info
+    modifier = {
+      prestige = 0.00
+    }
+    tooltip = lotr_history_note_desc
+  }
+  refugee_settlement = {
+    icon = migrant
+    modifier = {
+      national_manpower = 0.05
+      prestige = 0.05
+    }
+    tooltip = lotr_refugee_settlement_desc
+  }
+
+  numenor_pride = {
+    icon = shield
+    modifier = {
+      naval_power = 0.20
+      trade_income = 0.10
+    }
+    tooltip = lotr_numenor_pride_desc
+  }
+
+  elven_ring_boon = {
+    icon = crown
+    modifier = {
+      army_size = 0.10
+      diplomatic_reputation = 0.10
+    }
+    tooltip = lotr_elven_ring_boon_desc
+  }
+
+  last_alliance_member = {
+    icon = alliance
+    modifier = {
+      army_size = 0.15
+      prestige = 0.10
+    }
+    tooltip = lotr_last_alliance_member_desc
+  }
+
+  arnor_fragmented = {
+    icon = chaos
+    modifier = {
+      unrest = 2
+      national_manpower = -0.05
+    }
+    tooltip = lotr_arnor_fragmented_desc
+  }
+
+  rohan_founded = {
+    icon = horse
+    modifier = {
+      cavalry_bonus = 0.20
+      manpower = 0.10
+    }
+    tooltip = lotr_rohan_founded_desc
+  }
+
+  erebor_restored = {
+    icon = mine
+    modifier = {
+      production_income = 0.15
+      recruitment_speed = 0.10
+    }
+    tooltip = lotr_erebor_restored_desc
+  }
+
+fellowship_formed = {
+	icon = "gfx/interface/icons/modifiers/alliance.dds"
+	modifier = {
+		diplomatic_reputation = 0.15
+		army_morale = 0.05
+	}
+	tooltip = "lotr_fellowship_formed_desc"
+}
+
+fellowship_triumph = {
+	icon = "gfx/interface/icons/modifiers/crown.dds"
+	modifier = {
+		prestige = 0.25
+		stability = 1
+	}
+	tooltip = "lotr_fellowship_triumph_desc"
+}
+
+fellowship_broken = {
+	icon = "gfx/interface/icons/modifiers/harm.dds"
+	modifier = {
+		army_morale = -0.10
+		unrest = 1
+	}
+	tooltip = "lotr_fellowship_broken_desc"
+}
+
+beleriand_intact = {
+	icon = "gfx/interface/icons/modifiers/liberty.dds"
+	modifier = {
+		national_manpower = 0.10
+		prestige = 0.10
+	}
+	tooltip = "lotr_beleriand_intact_desc"
+}
+
+numenor_survived = {
+	icon = "gfx/interface/icons/modifiers/shield.dds"
+	modifier = {
+		naval_power = 0.25
+		global_tax = 0.15
+	}
+	tooltip = "lotr_numenor_survived_desc"
+}
+
+dwarrowdelf_restored = {
+	icon = "gfx/interface/icons/modifiers/mine.dds"
+	modifier = {
+		production_income = 0.20
+		fort_defense = 0.15
+	}
+	tooltip = "lotr_dwarrowdelf_restored_desc"
+}
+
+mordor_shattered = {
+	icon = "gfx/interface/icons/modifiers/harm.dds"
+	modifier = {
+		army_morale = -0.50
+		army_size = -0.40
+		unrest = 5
+	}
+	tooltip = "lotr_mordor_shattered_desc"
+}
+
+dark_lord_triumphant = {
+	icon = "gfx/interface/icons/modifiers/war.dds"
+	modifier = {
+		army_size = 0.35
+		army_morale = 0.20
+		prestige = 0.20
+	}
+	tooltip = "lotr_dark_lord_triumphant_desc"
+}

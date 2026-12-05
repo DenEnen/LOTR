@@ -1,0 +1,79 @@
+# lotr_first_age_events.txt
+# Prototype First Age events (narrative flags, branchable outcomes)
+
+lotr.8000 = {
+    id = lotr.8000
+    title = lotr.8000.t
+    desc = lotr.8000.d
+    trigger = {
+        # symbolic early First Age trigger
+        date = { year = 1 month = 1 day = 1 }
+        NOT = { has_global_flag = lotr_noldor_exiled }
+    }
+    immediate = {
+        set_global_flag = lotr_noldor_exiled
+        # consequences: increase Elven realms' lore (placeholder)
+        add_country_modifier = { who = RIV modifier = lotr_history_note_days days = 36500 }
+        add_country_modifier = { who = LOR modifier = lotr_history_note_days days = 36500 }
+    }
+}
+
+lotr.8010 = {
+    id = lotr.8010
+    title = lotr.8010.t
+    desc = lotr.8010.d
+    trigger = {
+        NOT = { has_global_flag = lotr_kinslaying_occurred }
+    }
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_kinslaying_occurred
+        # branchable moral event (prototype)
+    }
+    option = {
+        name = lotr.8010.a
+        ai_chance = { factor = 1 }
+        immediate = {
+            # consequences for Elves and division
+            add_country_modifier = { who = RIV modifier = lotr_history_note_days days = 36500 }
+            add_country_modifier = { who = LOR modifier = lotr_history_note_days days = 36500 }
+        }
+    }
+    option = {
+        name = lotr.8010.b
+        ai_chance = { factor = 1 }
+        immediate = {
+            # worsen relations
+            add_prestige = -0.05
+        }
+    }
+}
+
+lotr.8020 = {
+    id = lotr.8020
+    title = lotr.8020.t
+    desc = lotr.8020.d
+    trigger = {
+        NOT = { has_global_flag = lotr_dagor_bragollach }
+    }
+    immediate = {
+        set_global_flag = lotr_dagor_bragollach
+        # spread danger: increase unrest on Elven havens (placeholder)
+        run_scripted_effect = { id = lotr.apply_ring_corruption_yearly }
+    }
+}
+
+lotr.8030 = {
+    id = lotr.8030
+    title = lotr.8030.t
+    desc = lotr.8030.d
+    trigger = {
+        NOT = { has_global_flag = lotr_nirnaeth_arnoediad }
+    }
+    immediate = {
+        set_global_flag = lotr_nirnaeth_arnoediad
+        # narrative losses and refugee flows (placeholder)
+        trigger_event = { id = lotr.refugees_1301 }
+    }
+}
+

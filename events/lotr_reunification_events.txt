@@ -1,0 +1,36 @@
+# lotr_reunification_events.txt
+# Events to handle post-Ring reunification and political choices.
+
+lotr.3101 = {
+    id = lotr.3101
+    title = lotr.3101.t
+    desc = lotr.3101.d
+    trigger = {
+        has_global_flag = lotr_ring_destroyed
+        NOT = { has_global_flag = lotr_reunited_kingdom }
+    }
+    is_triggered_only = yes
+    immediate = {
+        # Offer a major choice: Aragorn reclaims the throne and reunites Arnor and Gondor
+    }
+    option = {
+        name = lotr.3101.a
+        ai_chance = { factor = 1 }
+        immediate = {
+            set_global_flag = lotr_reunited_kingdom
+            add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+            add_country_modifier = { who = ARN modifier = age_of_men_benefit days = 36500 }
+            # symbolic unification effects: prestige and stability
+            add_prestige = 0.15
+        }
+    }
+    option = {
+        name = lotr.3101.b
+        ai_chance = { factor = 0.5 }
+        immediate = {
+            # Choose a slow reconstruction path; smaller benefits
+            add_country_modifier = { who = GON modifier = lotr_history_note_days days = 36500 }
+            add_country_modifier = { who = ARN modifier = lotr_history_note_days days = 36500 }
+        }
+    }
+}

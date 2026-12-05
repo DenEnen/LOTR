@@ -1,0 +1,71 @@
+# Canonical Tolkien Timeline Anchors (FA 1 - FoA 120)
+# Reference file for EU5 LOTR Mod epoch and event scheduling
+
+# ==============================================================================
+# FIRST AGE (FA 1 - FA 587)
+# ==============================================================================
+# FA 1   : First Rising of the Sun and Moon; Awakening of Men in Hildorien; Fingolfin enters Middle-earth
+# FA 52  : Founding of Nargothrond by Finrod Felagund
+# FA 60  : Dagor Aglareb (Glorious Battle); Siege of Angband begins
+# FA 116 : Completion of Gondolin by Turgon
+# FA 455 : Dagor Bragollach (Battle of Sudden Flame); Siege of Angband broken
+# FA 465 : Quest of Beren and Luthien for the Silmaril
+# FA 472 : Nirnaeth Arnoediad (Battle of Unnumbered Tears)
+# FA 495 : Sack of Nargothrond by Glaurung
+# FA 503 : Ruin of Doriath; death of Thingol
+# FA 510 : Fall of Gondolin
+# FA 545 : War of Wrath begins
+# FA 587 : End of the War of Wrath; defeat of Morgoth and sinking of Beleriand
+
+# ==============================================================================
+# SECOND AGE (SA 1 - SA 3441)
+# ==============================================================================
+# SA 1    : Founding of the Grey Havens (Mithlond) and Lindon by Gil-galad
+# SA 32   : Edain reach Numenor; Elros Tar-Minyatur crowned first King of Numenor
+# SA 600  : First Numenorean ships return to Middle-earth (Veantur)
+# SA 750  : Founding of Eregion (Hollin) by the Noldor
+# SA 1000 : Sauron begins building Barad-dur in Mordor
+# SA 1200 : Sauron (as Annatar) arrives in Eregion; Numenoreans establish permanent havens
+# SA 1500 : Elven-smiths of Eregion begin forging the Rings of Power
+# SA 1600 : Sauron forges the One Ring in Mount Doom and completes Barad-dur
+# SA 1693 : War of the Elves and Sauron begins
+# SA 1697 : Fall of Eregion; founding of Rivendell (Imladris) by Elrond
+# SA 1700 : Tar-Minastir sends a great Numenorean fleet to aid Gil-galad
+# SA 1701 : Sauron defeated and driven out of Eriador
+# SA 2251 : First appearance of the Nazgul (Ringwraiths)
+# SA 3262 : Ar-Pharazon captures Sauron and brings him to Numenor
+# SA 3319 : Downfall of Numenor; Elendil and his sons escape to Middle-earth
+# SA 3320 : Founding of Arnor and Gondor by Elendil, Isildur, and Anarion
+# SA 3429 : Sauron attacks Gondor and captures Minas Ithil
+# SA 3430 : Formation of the Last Alliance of Elves and Men
+# SA 3434 : Battle of Dagorlad; Siege of Barad-dur begins
+# SA 3441 : Sauron overthrown by Gil-galad and Elendil; Isildur takes the One Ring
+
+# ==============================================================================
+# THIRD AGE (TA 2 - TA 3021)
+# ==============================================================================
+# TA 2    : Disaster of the Gladden Fields; death of Isildur and loss of the One Ring
+# TA 861  : Division of Arnor into Arthedain, Cardolan, and Rhudaur
+# TA 1000 : Arrival of the Istari (Wizards) in Middle-earth
+# TA 1300 : Rise of the Witch-king of Angmar
+# TA 1601 : Hobbits settle the Shire (Marcho and Blanco)
+# TA 1636 : Great Plague devastates Gondor and Eriador
+# TA 1974 : Fall of Arthedain and Fornost to Angmar
+# TA 1975 : Battle of Fornost; defeat of the Witch-king and fall of Angmar
+# TA 2002 : Fall of Minas Ithil (renamed Minas Morgul)
+# TA 2050 : Disappearance of King Earnur; Rule of the Ruling Stewards of Gondor begins
+# TA 2463 : Formation of the White Council; Smeagol acquires the One Ring
+# TA 2510 : Battle of the Field of Celebrant; Cirion grants Calenardhon to Eorl (founding of Rohan)
+# TA 2941 : Quest of Erebor; Bilbo Baggins finds the One Ring; Battle of Five Armies
+# TA 3018 : War of the Ring begins; Council of Elrond
+# TA 3019 : Battle of the Pelennor Fields; destruction of the One Ring; crowning of King Elessar
+# TA 3021 : Ring-bearers depart from the Grey Havens; end of the Third Age
+
+# ==============================================================================
+# FOURTH AGE (FoA 1 - FoA 120)
+# ==============================================================================
+# FoA 1   : Beginning of the Fourth Age under King Elessar of the Reunited Kingdom
+# FoA 15  : King Elessar visits the North and confirms the independence of the Shire
+# FoA 61  : Samwise Gamgee sails West from the Grey Havens
+# FoA 63  : Meriadoc Brandybuck and Peregrin Took travel to Rohan and Gondor
+# FoA 120 : Death of King Elessar; Legolas and Gimli sail West over the Sea

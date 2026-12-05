@@ -1,0 +1,7 @@
+# 1576 - Eastfold
+1576 = {
+    owner = ROH
+    controller = ROH
+    culture = rohirric
+    add_core = ROH
+}

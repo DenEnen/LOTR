@@ -1,0 +1,14 @@
+# lotr_corruption_yearly.txt
+# Global yearly event to trigger corruption application.
+
+lotr.2000 = {
+    id = lotr.2000
+    title = lotr.2000.t
+    desc = lotr.2000.d
+    trigger = {
+        # This is intended to be called by on_actions->on_yearly_pulse
+    }
+    immediate = {
+        run_scripted_effect = { id = lotr.apply_ring_corruption_yearly }
+    }
+}

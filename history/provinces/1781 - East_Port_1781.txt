@@ -1,0 +1,7 @@
+# 1781 - East Port
+1781 = {
+    owner = GON
+    controller = GON
+    culture = men
+    add_core = GON
+}

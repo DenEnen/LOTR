@@ -1,0 +1,62 @@
+# lotr_ring_mechanics.txt
+# Events to assign, transfer and destroy the One Ring at the country level.
+# These are triggered-only events; callers should pass 'who' (country tag) and
+# optional 'province' parameters when triggering them.
+
+lotr.assign_ring = {
+    id = lotr.assign_ring
+    is_triggered_only = yes
+    immediate = {
+        # expects 'who' and optional 'province'
+        set_global_flag = lotr_ring_assigned
+        set_global_value = { name = lotr_one_ring_state value = 0 }
+        set_global_string = { name = lotr_ring_holder_country value = who }
+        set_global_value = { name = lotr_ring_holder_province value = province }
+
+        # Apply permanent holder effects
+        add_country_modifier = { who = who modifier = lotr_ring_holder_bonus days = -1 }
+        add_country_modifier = { who = who modifier = ring_corruption days = -1 }
+
+        # Small prestige for taking the Ring (flavour)
+        add_prestige = 0.05
+    }
+}
+
+lotr.transfer_ring = {
+    id = lotr.transfer_ring
+    is_triggered_only = yes
+    immediate = {
+        # expects: 'from' (old holder) and 'who' (new holder), optional 'province'
+        # Remove modifiers from previous holder if provided
+        remove_country_modifier = { who = from modifier = lotr_ring_holder_bonus }
+        remove_country_modifier = { who = from modifier = ring_corruption }
+
+        # Assign to new holder
+        set_global_string = { name = lotr_ring_holder_country value = who }
+        set_global_value = { name = lotr_ring_holder_province value = province }
+        add_country_modifier = { who = who modifier = lotr_ring_holder_bonus days = -1 }
+        add_country_modifier = { who = who modifier = ring_corruption days = -1 }
+
+        # Notify world: small flavour prestige shift
+        add_prestige = 0.02
+    }
+}
+
+lotr.destroy_ring = {
+    id = lotr.destroy_ring
+    is_triggered_only = yes
+    immediate = {
+        # expects 'who' parameter indicating who caused the destruction (optional)
+        remove_country_modifier = { who = who modifier = lotr_ring_holder_bonus }
+        remove_country_modifier = { who = who modifier = ring_corruption }
+        remove_global_flag = lotr_ring_assigned
+        set_global_flag = lotr_ring_destroyed
+
+        # Grant Age of Men benefit to the country responsible for the Ring's destruction
+        add_country_modifier = { who = who modifier = age_of_men_benefit days = 36500 }
+
+        # Narrative hooks: trigger outcomes
+        trigger_event = { id = lotr.3100 who = who }
+        trigger_event = { id = lotr.3200 who = who }
+    }
+}

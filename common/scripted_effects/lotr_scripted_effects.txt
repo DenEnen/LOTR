@@ -1,0 +1,27 @@
+# lotr_scripted_effects.txt
+# Prototype scripted effects for the LOTR mod. These are engine-style
+# script snippets intended to be called from events.
+# NOTE: The exact effect function names may need to be adjusted to EU5
+# scripting API. Keep these as clear, well-documented prototypes.
+
+sink_provinces = {
+    # sink_provinces = { province_ids = { 1201 1202 1203 } }
+    # For each province in the list do:
+    #  - change terrain to sea
+    #  - remove owner and cores
+    #  - add province modifier "prov_sunken"
+    #  - add overlay gfx (sunken overlay)
+
+    change_province_terrain = {
+        # placeholder: engine call expects a province id
+        # Example usage inside an event: call_scripted_effect = sink_provinces:{ 1201 1202 }
+    }
+
+    remove_province_owner = yes
+    remove_province_cores = yes
+    add_province_modifier = prov_sunken
+    # overlay path convention (prototype): gfx/provinces/overlays/sunken/<province_id>.dds
+    # spawn refugees: create_refugees_nearby = yes
+}
+
+# Additional scripted effects can be added here (spawn_refugees, give_nation_core, etc.)

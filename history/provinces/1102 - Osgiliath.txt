@@ -1,0 +1,7 @@
+# 1102 - Osgiliath
+1102 = {
+    owner = GON
+    controller = GON
+    culture = dunedain
+    add_core = GON
+}

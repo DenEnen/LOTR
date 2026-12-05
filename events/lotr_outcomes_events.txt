@@ -1,0 +1,29 @@
+# lotr_outcomes_events.txt
+
+lotr.3100 = {
+    # Aragorn crowned (narrative)
+    id = lotr.3100
+    title = lotr.3100.t
+    desc = lotr.3100.d
+    is_triggered_only = yes
+    immediate = {
+        # Example: grant large legitimacy, prestige and restore stability
+        add_country_modifier = { modifier = age_of_men_benefit days = 36500 }
+        add_prestige = 0.20
+        # If Gondor exists, boost it significantly
+        # add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+    }
+}
+
+lotr.3200 = {
+    # Elves depart for the West (narrative)
+    id = lotr.3200
+    title = lotr.3200.t
+    desc = lotr.3200.d
+    is_triggered_only = yes
+    immediate = {
+        # Apply long-term modifiers to elven realms: decreased population, culture drift
+        # add_country_modifier = { who = RIV modifier = elvish_departure days = 36500 }
+        # Trigger migration & diplomacy changes
+    }
+}

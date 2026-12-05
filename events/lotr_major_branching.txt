@@ -1,0 +1,102 @@
+# lotr_major_branching.txt
+# Several branchable, prototype events across Ages (safe effects)
+
+lotr.7000 = {
+    id = lotr.7000
+    title = lotr.7000.t
+    desc = lotr.7000.d
+    trigger = {
+        date = { year = 3434 month = 1 day = 1 }
+        NOT = { has_global_flag = lotr_last_alliance_formed }
+    }
+    immediate = {
+        set_global_flag = lotr_last_alliance_formed
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 36500 }
+        add_country_modifier = { who = ARN modifier = lotr_history_note_days days = 36500 }
+    }
+}
+
+lotr.7010 = {
+    id = lotr.7010
+    title = lotr.7010.t
+    desc = lotr.7010.d
+    is_triggered_only = yes
+    immediate = {
+        # Present a choice for Arthedain's future
+    }
+    option = {
+        name = lotr.7010.a
+        ai_chance = { factor = 1 }
+        immediate = {
+            add_country_modifier = { who = ART modifier = age_of_men_benefit days = 3650 }
+            add_prestige = 0.10
+        }
+    }
+    option = {
+        name = lotr.7010.b
+        ai_chance = { factor = 1 }
+        immediate = {
+            add_country_modifier = { who = ART modifier = ring_bearer_failed_destroy days = 3650 }
+            add_prestige = -0.05
+            set_global_flag = arthedain_fragmented
+        }
+    }
+}
+
+lotr.7020 = {
+    id = lotr.7020
+    title = lotr.7020.t
+    desc = lotr.7020.d
+    trigger = {
+        date = { year = 1975 month = 1 day = 1 }
+        NOT = { has_global_flag = angmar_risen }
+    }
+    immediate = {
+        set_global_flag = angmar_risen
+        add_country_modifier = { who = RHU modifier = lotr_history_note_days days = 36500 }
+    }
+}
+
+lotr.7030 = {
+    id = lotr.7030
+    title = lotr.7030.t
+    desc = lotr.7030.d
+    is_triggered_only = yes
+    immediate = {
+        # Battle outcome: choose which side prevails
+    }
+    option = {
+        name = lotr.7030.a
+        ai_chance = { factor = 1 }
+        immediate = {
+            add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+            set_global_flag = pelennor_victory_gondor
+        }
+    }
+    option = {
+        name = lotr.7030.b
+        ai_chance = { factor = 1 }
+        immediate = {
+            add_country_modifier = { who = MOR modifier = mordor_ring_influence days = 36500 }
+            set_global_flag = pelennor_victory_mordor
+        }
+    }
+}
+
+lotr.7040 = {
+    id = lotr.7040
+    title = lotr.7040.t
+    desc = lotr.7040.d
+    trigger = {
+        has_global_flag = lotr_ring_destroyed
+        NOT = { has_global_flag = age_of_men_event_fired }
+    }
+    immediate = {
+        set_global_flag = age_of_men_event_fired
+        add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+        add_country_modifier = { who = ARN modifier = age_of_men_benefit days = 36500 }
+        # trigger narrative crowning
+        trigger_event = { id = lotr.3100 who = GON }
+    }
+}
+

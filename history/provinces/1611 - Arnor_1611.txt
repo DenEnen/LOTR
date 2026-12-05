@@ -1,0 +1,7 @@
+# 1611 - Arnor_1611
+1611 = {
+    owner = ART
+    controller = ART
+    culture = dunedain
+    add_core = ART
+}

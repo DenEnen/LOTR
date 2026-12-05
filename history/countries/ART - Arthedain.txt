@@ -1,0 +1,9 @@
+# ART - Arthedain (prototype)
+
+ART = {
+    name = "Arthedain"
+    government = monarchy
+    culture = dunedain
+    capital = 1515
+    ruler = { name = "Arvedui" dynasty = "House of Arthedain" portrait = "GFX_portrait_ART" }
+}

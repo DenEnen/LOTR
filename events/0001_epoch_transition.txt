@@ -1,0 +1,5 @@
+# 0001_epoch_transition.txt
+# This file contained prototype epoch transition definitions; authoritative implementations
+# now live in events/lotr_epoch_transitions_impl.txt. Keep this file as historical notes.
+
+# See events/lotr_epoch_transitions_impl.txt for the current Downfall and Beleriand sink events.

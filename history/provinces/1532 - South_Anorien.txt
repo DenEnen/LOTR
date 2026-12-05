@@ -1,0 +1,7 @@
+# 1532 - South Anorien
+1532 = {
+    owner = GON
+    controller = GON
+    culture = dunedain
+    add_core = GON
+}

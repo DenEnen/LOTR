@@ -1,0 +1,7 @@
+# 1534 - Isengard Plain
+1534 = {
+    owner = ISG
+    controller = ISG
+    culture = dunedain
+    add_core = ISG
+}

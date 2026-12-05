@@ -1,0 +1,7 @@
+# 1522 - Western Eriador
+1522 = {
+    owner = ERI
+    controller = ERI
+    culture = dunedain
+    add_core = ERI
+}

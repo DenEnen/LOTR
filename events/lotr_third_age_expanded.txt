@@ -1,0 +1,89 @@
+# lotr_third_age_expanded.txt
+# Substantial Third Age events with triggers, branching choices and gameplay consequences
+
+lotr.7200 = {
+    # The Division of Arnor (prototype canonical event)
+    id = lotr.7200
+    title = lotr.7200.t
+    desc = lotr.7200.d
+    trigger = {
+        date = { year = 1975 month = 1 day = 1 }
+        NOT = { has_global_flag = lotr_arnor_divided }
+    }
+    immediate = {
+        set_global_flag = lotr_arnor_divided
+        # Present options: preserve kingdom or accept peaceful division
+    }
+    option = {
+        name = lotr.7200.a
+        ai_chance = { factor = 1 }
+        immediate = {
+            # Preserve Arnor: temporary boost, but tension remains
+            add_country_modifier = { who = ARN modifier = lotr_history_note_days days = 36500 }
+            add_prestige = 0.05
+        }
+    }
+    option = {
+        name = lotr.7200.b
+        ai_chance = { factor = 1 }
+        immediate = {
+            # Peaceful division: create lasting successor realms (add modifiers to reflect new realms)
+            add_country_modifier = { who = ART modifier = lotr_history_note_days days = 36500 }
+            add_country_modifier = { who = CAR modifier = lotr_history_note_days days = 36500 }
+            add_country_modifier = { who = RHU modifier = lotr_history_note_days days = 36500 }
+            add_country_modifier = { who = ARN modifier = arnor_fragmented days = 36500 }
+        }
+    }
+}
+
+lotr.7210 = {
+    # Angmar rises to power in the North (TA 1975 - linked to lotr.7020 prototype)
+    id = lotr.7210
+    title = lotr.7210.t
+    desc = lotr.7210.d
+    trigger = {
+        date = { year = 1975 month = 6 day = 1 }
+        NOT = { has_global_flag = angmar_dominion }
+    }
+    immediate = {
+        set_global_flag = angmar_dominion
+        add_country_modifier = { who = ANG modifier = lotr_history_note_days days = 36500 }
+        add_country_modifier = { who = RHU modifier = arnor_fragmented days = 36500 }
+    }
+}
+
+lotr.7300 = {
+    # Founding of Rohan (Third Age ~2510)
+    id = lotr.7300
+    title = lotr.7300.t
+    desc = lotr.7300.d
+    trigger = {
+        date = { year = 2510 month = 3 day = 1 }
+        NOT = { has_global_flag = rohan_founded }
+    }
+    immediate = {
+        set_global_flag = rohan_founded
+        add_country_modifier = { who = ROH modifier = rohan_founded days = 36500 }
+        # Grant Westfold/Eastfold to Rohan in a narrative sense (province modifiers applied)
+        add_province_modifier = { province = 1575 modifier = prov_refugee days = 36500 }
+        add_province_modifier = { province = 1576 modifier = prov_refugee days = 36500 }
+    }
+}
+
+lotr.7310 = {
+    # Erebor restored (Dain returns) - TA 2941 (after Smaug falls)
+    id = lotr.7310
+    title = lotr.7310.t
+    desc = lotr.7310.d
+    trigger = {
+        date = { year = 2941 month = 4 day = 1 }
+        NOT = { has_global_flag = erebor_restored_flag }
+    }
+    immediate = {
+        set_global_flag = erebor_restored_flag
+        add_country_modifier = { who = DWR modifier = erebor_restored days = 36500 }
+        add_province_modifier = { province = 1590 modifier = prov_refugee days = 36500 }
+    }
+}
+
+# End of third age expansions

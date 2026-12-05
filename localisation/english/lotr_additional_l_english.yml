@@ -1,0 +1,338 @@
+l_english:
+  lotr.1000.t: "The One Ring is Forged"
+  lotr.1000.d: "Sauron secretly forges the One Ring in the fires of Orodruin."
+
+  lotr.1100.t: "Isildur Claims the Ring"
+  lotr.1100.d: "After the fall of Barad-dur, Isildur takes the Ring as spoils of war."
+
+  lotr.1200.t: "The Ring's Whisper"
+  lotr.1200.d: "The bearer of the One Ring is slowly corrupted by its power."
+
+  lotr.1210.t: "The Ring's Influence"
+  lotr.1210.d: "The realm that holds the Ring feels the weight of its power."
+
+  lotr.1220.t: "A Temptation"
+  lotr.1220.d: "The Ring whispers to its bearer. The heart is tested."
+
+  lotr.3000.t: "Mount Doom: The End"
+  lotr.3000.d: "If the Ring is brought to Orodruin, there is a chance it can be destroyed."
+
+  lotr.3000.a: "Attempt to destroy the Ring"
+  lotr.3000.b: "Keep the Ring"
+
+  lotr_prov_sunken_desc: "This province has been submerged by cataclysmic events and is impassable."
+
+  lotr.4000.t: "The Downfall of Númenor"
+  lotr.4000.d: "The island-kingdom of Númenor is drowned in the Great Wave."
+
+  lotr.5000.t: "The War of Wrath"
+  lotr.5000.d: "The War of Wrath ends and Beleriand is overwhelmed by the sea."
+
+  lotr.3100.t: "A King is Crowned"
+  lotr.3100.d: "The return of the King heralds a new age for Men."
+
+  lotr.3200.t: "The Farewell of the Elves"
+  lotr.3200.d: "The Elves prepare to depart the shores of Middle-earth for the West."
+
+  lotr.sink_1201.t: "Númenor: Coastal Region Sinks"
+  lotr.sink_1201.d: "A titanic wave sweeps this coastal province beneath the sea during the Downfall of Númenor."
+
+  lotr.sink_1202.t: "Númenor: Harbor Lost"
+  lotr.sink_1202.d: "The harbour and its settlements are claimed by the ocean."
+
+  lotr.sink_1203.t: "Númenor: City Submerged"
+  lotr.sink_1203.d: "A city is swallowed by the sea as the island falls into ruin."
+
+  lotr.sink_1301.t: "Beleriand: Shoreline Overrun"
+  lotr.sink_1301.d: "Torrents and rising waters consume the coast as the War of Wrath concludes."
+
+  lotr.sink_1302.t: "Beleriand: Drowned Fields"
+  lotr.sink_1302.d: "Fertile plains are turned into a shallow sea, ending their old life."
+
+  lotr.sink_1303.t: "Beleriand: Fallen Harbor"
+  lotr.sink_1303.d: "A once busy port is no more, lost beneath the waves."
+
+  lotr.sink_1304.t: "Beleriand: Islands Remain"
+  lotr.sink_1304.d: "Only small islands and skerries mark where great realms once stood."
+
+  # Ring mechanic events
+  lotr.assign_ring.t: "The One Ring Assigned"
+  lotr.assign_ring.d: "The One Ring has been claimed by a new master, altering the balance of power."
+
+  lotr.transfer_ring.t: "The One Ring Changes Hands"
+  lotr.transfer_ring.d: "The One Ring has been transferred to a new holder, spreading its influence."
+
+  lotr.destroy_ring.t: "The One Ring is Destroyed"
+  lotr.destroy_ring.d: "The One Ring has been destroyed in the fires of Orodruin; its power is ended."
+
+  lotr.2000.t: "The Burden of the Ring"
+  lotr.2000.d: "The One Ring's presence gnaws at those who carry its power. The land feels it as unrest and strife."
+
+  lotr.1000.t: "The One Ring is Forged"
+  lotr.1000.d: "Sauron secretly forges the One Ring in the fires of Orodruin."
+
+  lotr.1100.t: "Isildur Claims the Ring"
+  lotr.1100.d: "After the fall of Barad-dur, Isildur takes the Ring as spoils of war."
+
+  lotr.3000.t: "Mount Doom: The End"
+  lotr.3000.d: "If the Ring is brought to Orodruin, there is a chance it can be destroyed."
+
+
+  lotr.9010.t: "Debug: Assign Ring to Mordor"
+  lotr.9010.d: "Debug helper event: assigns the One Ring to Mordor for testing."
+
+  # Third Age event stubs
+  lotr.6000.t: "Sauron's Shadow Returns"
+  lotr.6000.d: "A shadow returns to Middle-earth, stirring old fears."
+  lotr.6010.t: "The War of the Ring Begins"
+  lotr.6010.d: "The great war between the Shadow and the Free Peoples begins."
+  lotr.6020.t: "Battle of the Pelennor Fields"
+  lotr.6020.d: "A titanic battle near Minas Tirith shakes the fate of kingdoms."
+  lotr.6030.t: "Sauron is Defeated"
+  lotr.6030.d: "With the Ring destroyed, the Dark Lord's power collapses."
+  # Refugee events and modifiers
+  lotr.refugees_1201.t: "Numenorean Refugees Land in Gondor"
+  lotr.refugees_1201.d: "Survivors of the Downfall of N\u00famenor are landed in neighbouring realms."
+  lotr.refugees_1202.t: "Numenorean Refugees Seek Shelter"
+  lotr.refugees_1202.d: "Refugees wash ashore, seeking new homes in the West."
+  lotr.refugees_1203.t: "Refugee Influx"
+  lotr.refugees_1203.d: "A wave of refugees arrives, straining local resources."
+
+  lotr.refugees_1301.t: "Refugees of Beleriand"
+  lotr.refugees_1301.d: "The drowning of Beleriand sends survivors east to safer shores."
+  lotr.refugees_1302.t: "Refugees Flee the Sea"
+  lotr.refugees_1302.d: "Survivors flee inland, arriving in Elven havens."
+  lotr.refugees_1303.t: "Beleriand Survivors Arrive"
+  lotr.refugees_1303.d: "Small communities of survivors arrive at Lindon and Rivendell."
+  lotr.refugees_1304.t: "Exiles from Beleriand"
+  lotr.refugees_1304.d: "Exiles tell tales of sunk lands and lost kin."
+
+  lotr.4010.t: "After the Downfall of N\u00famenor"
+  lotr.4010.d: "The sea has reclaimed Númenor. The rulers of the West must decide whether to take survivors in."
+  lotr.4010.a: "Accept survivors and resettle"
+  lotr.4010.b: "Turn away and abandon hope"
+
+  lotr_prov_refugee_desc: "Refugee settlement — temporary boost to manpower and tax, with social strain."
+  lotr_refugee_settlement_desc: "Hosting refugees. Temporary manpower and prestige gains for your realm."
+  lotr.1110.t: "Isildur Slain — The Ring is Lost"
+  lotr.1110.d: "Isildur is cut down at the Gladden Fields and the Ring is lost to the waters."
+
+  lotr.1120.t: "Gollum Claims the Ring"
+  lotr.1120.d: "A nameless creature comes into possession of the Ring, hidden away in the dark."
+
+  lotr.1130.t: "Bilbo Finds a Ring"
+  lotr.1130.d: "Bilbo Baggins finds a small, magic ring during a fateful adventure."
+
+  lotr.1140.t: "Frodo's Inheritance"
+  lotr.1140.d: "Frodo Baggins becomes the Ring-bearer, inheriting a terrible responsibility."
+
+  lotr.3010.t: "The Fellowship is Formed"
+  lotr.3010.d: "A company sets out from Rivendell to carry the Ring into danger."
+  lotr.3020.t: "Fellowship: Success"
+  lotr.3020.d: "The fellowship's plan has borne fruit; hope is renewed throughout the West."
+  lotr.3030.t: "Fellowship: Failure"
+  lotr.3030.d: "The fellowship has failed in its task; the world grows darker."
+  lotr.7000.t: "The Last Alliance Forms"
+  lotr.7000.d: "A grand alliance of Elves and Men marches against the Shadow."
+
+  lotr.7010.t: "Arnor's Fate"
+  lotr.7010.d: "The realms of the North face a terrible choice as new threats rise."
+  lotr.7010.a: "Stand and defend the North"
+  lotr.7010.b: "Accept fragmentation and seek safety"
+
+  lotr.7020.t: "The Rise of Angmar"
+  lotr.7020.d: "A new power stalks the North, carving kingdoms from the polity of Arnor."
+
+  lotr.7030.t: "The Great Battle"
+  lotr.7030.d: "A titanic battle decides whether the Shadow or the Free Peoples hold sway."
+  lotr.7030.a: "Victory for Gondor"
+  lotr.7030.b: "Victory for Mordor"
+
+  lotr.7040.t: "The Age of Men Begins"
+  lotr.7040.d: "With the Ring destroyed, the dominance of Men is assured and a new age dawns."
+  lotr.8000.t: "The Exile of the Noldor"
+  lotr.8000.d: "Great houses of the Eldar move to Middle-earth, bringing strife and new wars."
+  lotr.8010.t: "The Kinslaying at Alqualondë"
+  lotr.8010.d: "Dark choices are made on the shores of Aman; the Noldor's fate is stained."
+  lotr.8010.a: "We stood by our kin"
+  lotr.8010.b: "We turned away in sorrow"
+  lotr.8020.t: "Dagor Bragollach"
+  lotr.8020.d: "The sudden flame breaks the lands and opens the gates of Angband."
+  lotr.8030.t: "Nirnaeth Arnoediad"
+  lotr.8030.d: "The Battle of Unnumbered Tears rends the freedom of many kingdoms."
+
+  # Canonical tree stubs 8100..8129 (auto-generated)
+  lotr.8100.t: "Canonical Event 8100"
+  lotr.8100.d: "Placeholder description for canonical event 8100."
+
+  lotr.8101.t: "Canonical Event 8101"
+  lotr.8101.d: "Placeholder description for canonical event 8101."
+
+  lotr.8102.t: "Canonical Event 8102"
+  lotr.8102.d: "Placeholder description for canonical event 8102."
+
+  lotr.8103.t: "Canonical Event 8103"
+  lotr.8103.d: "Placeholder description for canonical event 8103."
+
+  lotr.8104.t: "Canonical Event 8104"
+  lotr.8104.d: "Placeholder description for canonical event 8104."
+
+  lotr.8105.t: "Canonical Event 8105"
+  lotr.8105.d: "Placeholder description for canonical event 8105."
+
+  lotr.8106.t: "Canonical Event 8106"
+  lotr.8106.d: "Placeholder description for canonical event 8106."
+
+  lotr.8107.t: "Canonical Event 8107"
+  lotr.8107.d: "Placeholder description for canonical event 8107."
+
+  lotr.8108.t: "Canonical Event 8108"
+  lotr.8108.d: "Placeholder description for canonical event 8108."
+
+  lotr.8109.t: "Canonical Event 8109"
+  lotr.8109.d: "Placeholder description for canonical event 8109."
+
+  lotr.8110.t: "Canonical Event 8110"
+  lotr.8110.d: "Placeholder description for canonical event 8110."
+
+  lotr.8111.t: "Canonical Event 8111"
+  lotr.8111.d: "Placeholder description for canonical event 8111."
+
+  lotr.8112.t: "Canonical Event 8112"
+  lotr.8112.d: "Placeholder description for canonical event 8112."
+
+  lotr.8113.t: "Canonical Event 8113"
+  lotr.8113.d: "Placeholder description for canonical event 8113."
+
+  lotr.8114.t: "Canonical Event 8114"
+  lotr.8114.d: "Placeholder description for canonical event 8114."
+
+  lotr.8115.t: "Canonical Event 8115"
+  lotr.8115.d: "Placeholder description for canonical event 8115."
+
+  lotr.8116.t: "Canonical Event 8116"
+  lotr.8116.d: "Placeholder description for canonical event 8116."
+
+  lotr.8117.t: "Canonical Event 8117"
+  lotr.8117.d: "Placeholder description for canonical event 8117."
+
+  lotr.8118.t: "Canonical Event 8118"
+  lotr.8118.d: "Placeholder description for canonical event 8118."
+
+  lotr.8119.t: "Canonical Event 8119"
+  lotr.8119.d: "Placeholder description for canonical event 8119."
+
+  lotr.8120.t: "Canonical Event 8120"
+  lotr.8120.d: "Placeholder description for canonical event 8120."
+
+  lotr.8121.t: "Canonical Event 8121"
+  lotr.8121.d: "Placeholder description for canonical event 8121."
+
+  lotr.8122.t: "Canonical Event 8122"
+  lotr.8122.d: "Placeholder description for canonical event 8122."
+
+  lotr.8123.t: "Canonical Event 8123"
+  lotr.8123.d: "Placeholder description for canonical event 8123."
+
+  lotr.8124.t: "Canonical Event 8124"
+  lotr.8124.d: "Placeholder description for canonical event 8124."
+
+  lotr.8125.t: "Canonical Event 8125"
+  lotr.8125.d: "Placeholder description for canonical event 8125."
+
+  lotr.8126.t: "Canonical Event 8126"
+  lotr.8126.d: "Placeholder description for canonical event 8126."
+
+  lotr.8127.t: "Canonical Event 8127"
+  lotr.8127.d: "Placeholder description for canonical event 8127."
+
+  lotr.8128.t: "Canonical Event 8128"
+  lotr.8128.d: "Placeholder description for canonical event 8128."
+
+  lotr.8129.t: "Canonical Event 8129"
+  lotr.8129.d: "Placeholder description for canonical event 8129."
+
+  # Second Age events
+  lotr.2100.t: "Founding of Numenor"
+  lotr.2100.d: "The Valar raise a great island to the Edain: Numenor is founded."
+
+  lotr.2110.t: "Sauron's First Rising"
+  lotr.2110.d: "A shadow gathers in the east: Sauron makes his name feared in Middle-earth."
+
+  lotr.2120.t: "Annatar's Gifts"
+  lotr.2120.d: "A kindly-seeming lord offers gifts to the Elves, and the making of Rings begins."
+  lotr.2120.a: "Accept the gifts"
+  lotr.2120.b: "Refuse and beware"
+
+  lotr.2130.t: "The Last Alliance Forms"
+  lotr.2130.d: "Elves and Men gather their strength to march against the Dark. Will you join?"
+  lotr.2130.a: "We will ride to war"
+  lotr.2130.b: "We shall remain behind"
+
+  # Third Age events
+  lotr.7200.t: "Arnor Divided"
+  lotr.7200.d: "The kingdom in the North faces a crisis; division is proposed."
+  lotr.7200.a: "Preserve the realm"
+  lotr.7200.b: "Divide peacefully"
+
+  lotr.7210.t: "Angmar Stirs"
+  lotr.7210.d: "A hostile power rises in the north. Borders will be tested."
+
+  lotr.7300.t: "The Birth of Rohan"
+  lotr.7300.d: "The horse-lords come into their own in the wide fields of the Riddermark."
+
+  lotr.7310.t: "Erebor Restored"
+  lotr.7310.d: "Stone-halls are reclaimed; Dwarves reclaim old wealth and forge new bonds."
+
+  # First & Fourth Age additions
+  lotr.8040.t: "The Kinslaying's Aftermath"
+  lotr.8040.d: "The bitter choices of old echo; kinship is stained and exile follows."
+
+  lotr.9040.t: "Post-war Reconstruction"
+  lotr.9040.d: "With the Shadow ended, the realms of Men must decide how to rebuild."
+  lotr.9040.a: "Strong-handed restoration"
+  lotr.9040.b: "Council-led rebuilding"
+
+  # New modifier tooltips
+  lotr_numenor_pride_desc: "Numenorean pride - naval skill and trade advantage." 
+  lotr_elven_ring_boon_desc: "Elven Ring-borne boon: strength in arms and diplomacy, with hidden cost."
+  lotr_last_alliance_member_desc: "Participant of the Last Alliance: pride and military renown."
+  lotr_arnor_fragmented_desc: "Arnor fragmenting: unrest and loss of manpower."
+  lotr_rohan_founded_desc: "House of the Horse: improved cavalry and manpower."
+  lotr_erebor_restored_desc: "Erebor restored: production and recruitment benefits from the mines."
+  lotr.2135.t: "After the Last Alliance"
+  lotr.2135.d: "The Last Alliance's success changes the balance: Mordor's strength wanes and the victors are celebrated."
+  lotr.2136.t: "Last Alliance Fails"
+  lotr.2136.d: "The Alliance failed to defeat the Dark; Mordor's shadow persists and northern realms suffer."
+  lotr.8050.t: "Awakening of the Elves"
+  lotr.8050.d: "The Eldar awaken and walk the lands of Middle-earth. Their arts and wisdom grow."
+  lotr.8060.t: "The Silmarils are Forged"
+  lotr.8060.d: "The light of the Two Trees is captured in jewels that will change the fate of Elves and Men."
+  lotr.8070.t: "War of Wrath Preparations"
+  lotr.8070.d: "The host of the West gathers to release the Valar's wrath upon Morgoth."
+  lotr.5010.t: "Wrath Unleashed"
+  lotr.5010.d: "The earth is torn; Beleriand is sundered and the seas take much. Refugees seek havens."
+  accept_numenor_survivors: "Accept Numenor Survivors"
+  accept_numenor_survivors_desc: "Open your ports and welcome survivors from the drowned island."
+  call_last_alliance: "Call the Last Alliance"
+  call_last_alliance_desc: "Rally Elves and Men for a great war against the Dark."
+  lotr.2135.t: "After the Last Alliance"
+  lotr.2135.d: "(Already appended earlier)"
+  lotr.3101.t: "A New Reunited Kingdom"
+  lotr.3101.d: "The leaders of Men must decide whether to reunite Arnor and Gondor under one crown."
+  lotr.3101.a: "Crown the Heir - Restore the Line"
+  lotr.3101.b: "Rebuild by Council"
+  lotr.8100.t: "Noldor's Rebellion"
+  lotr.8100.d: "The Noldor turn their eyes west and take up arms; exile and grief follow."
+  lotr.8101.t: "The Silmarils are Forged"
+  lotr.8101.d: "Jewel-craft beyond compare is wrought and the world will not be the same."
+  lotr.8102.t: "The Kinslaying"
+  lotr.8102.d: "A grievous crime is committed among kin; hatred spreads farther than the arrows."
+  lotr.8103.t: "Beleriand is Sundered"
+  lotr.8103.d: "The wrath of the Valar rends the lands; many are drowned and whole peoples scatter."
+  lotr.8104.t: "The Sundering of Realms"
+  lotr.8104.d: "Old boundaries break and new petty realms arise from the ruins of greater kings."
+  lotr.8105.t: "The Downfall's Fallout"
+  lotr.8105.d: "Isles sink and refugees arrive; the world is less than it was."
+  lotr.8106.t: "The Shadow Grows"
+  lotr.8106.d: "A dark power consolidates in the East; its influence is felt even in far lands."

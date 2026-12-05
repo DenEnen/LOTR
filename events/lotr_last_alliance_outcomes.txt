@@ -1,0 +1,40 @@
+# lotr_last_alliance_outcomes.txt
+# Consequences and outcomes for the Last Alliance event (Second Age)
+
+lotr.2135 = {
+    id = lotr.2135
+    title = lotr.2135.t
+    desc = lotr.2135.d
+    trigger = {
+        has_global_flag = lotr_last_alliance_success
+        NOT = { has_global_flag = lotr_last_alliance_outcome_set }
+    }
+    immediate = {
+        set_global_flag = lotr_last_alliance_outcome_set
+        # Remove Mordor's deep influence when the Alliance succeeds
+        remove_country_modifier = { who = MOR modifier = mordor_ring_influence }
+        # Grant Last Alliance member modifiers to primary participants
+        add_country_modifier = { who = GON modifier = last_alliance_member days = 36500 }
+        add_country_modifier = { who = ARN modifier = last_alliance_member days = 36500 }
+        add_country_modifier = { who = RIV modifier = last_alliance_member days = 36500 }
+        # Small prestige and army morale boost to members
+        add_prestige = 0.05
+    }
+}
+
+lotr.2136 = {
+    id = lotr.2136
+    title = lotr.2136.t
+    desc = lotr.2136.d
+    trigger = {
+        has_global_flag = lotr_last_alliance_failed
+        NOT = { has_global_flag = lotr_last_alliance_outcome_set }
+    }
+    immediate = {
+        set_global_flag = lotr_last_alliance_outcome_set
+        # Negative consequences: Mordor remains strong; Arnor under strain
+        add_country_modifier = { who = MOR modifier = mordor_ring_influence days = 36500 }
+        add_country_modifier = { who = ARN modifier = arnor_fragmented days = 36500 }
+        add_prestige = -0.05
+    }
+}

@@ -1,0 +1,7 @@
+# 1771 - Ironmarsh
+1771 = {
+    owner = GON
+    controller = GON
+    culture = men
+    add_core = GON
+}

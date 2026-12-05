@@ -1,0 +1,7 @@
+# 1671 - Mordor_1671
+1671 = {
+    owner = MOR
+    controller = MOR
+    culture = orc
+    add_core = MOR
+}

@@ -1,0 +1,8 @@
+# lotr_core_events.txt
+# This file originally contained prototype duplicates of core ring events.
+# Those definitions have been moved to the dedicated ring events files.
+# Keep this file as a safe place for small glue events and notes.
+
+# NOTE: Do not duplicate event IDs across files. See events/lotr_ring_events.txt
+# and events/lotr_ring_history.txt for the canonical definitions of core ring events.
+

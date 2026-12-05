@@ -1,0 +1,15 @@
+# MOR - Mordor history (prototype)
+# Minimal starting data for Mordor for the prototype build.
+
+MOR = {
+    name = "Mordor"
+    government = despotism
+    culture = mordor_orc
+    capital = 1001
+    ruler = {
+        name = "Sauron"
+        dynasty = "The Dark"
+        immortal = yes
+    }
+    # placeholder starting modifiers and army bonuses
+}
