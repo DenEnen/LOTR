@@ -54,3 +54,14 @@ l_english:
 
   lotr.sink_1304.t: "Beleriand: Islands Remain"
   lotr.sink_1304.d: "Only small islands and skerries mark where great realms once stood."
+
+  # Ring mechanic events
+  lotr.assign_ring.t: "The One Ring Assigned"
+  lotr.assign_ring.d: "The One Ring has been claimed by a new master, altering the balance of power."
+
+  lotr.transfer_ring.t: "The One Ring Changes Hands"
+  lotr.transfer_ring.d: "The One Ring has been transferred to a new holder, spreading its influence."
+
+  lotr.destroy_ring.t: "The One Ring is Destroyed"
+  lotr.destroy_ring.d: "The One Ring has been destroyed in the fires of Orodruin; its power is ended."
+

@@ -1,0 +1,30 @@
+# lotr_ring_scripted_effects.txt
+# Reusable scripted effects to apply or remove ring modifiers on a country.
+
+# Apply ring holder modifiers to the given country (expects 'who' parameter)
+lotr.apply_ring_modifiers_to = {
+    add_country_modifier = { who = who modifier = lotr_ring_holder_bonus days = -1 }
+    add_country_modifier = { who = who modifier = ring_corruption days = -1 }
+}
+
+# Remove ring holder modifiers from the given country (expects 'who' parameter)
+lotr.remove_ring_modifiers_from = {
+    remove_country_modifier = { who = who modifier = lotr_ring_holder_bonus }
+    remove_country_modifier = { who = who modifier = ring_corruption }
+}
+
+# Convenience helper: assign ring by applying modifiers and setting globals
+lotr.assign_ring_helper = {
+    set_global_flag = lotr_ring_assigned
+    set_global_string = { name = lotr_ring_holder_country value = who }
+    set_global_value = { name = lotr_ring_holder_province value = province }
+    run_scripted_effect = { id = lotr.apply_ring_modifiers_to who = who }
+}
+
+# Convenience helper: destroy ring consequences (expects 'who' parameter)
+lotr.on_ring_destroyed = {
+    run_scripted_effect = { id = lotr.remove_ring_modifiers_from who = who }
+    remove_global_flag = lotr_ring_assigned
+    set_global_flag = lotr_ring_destroyed
+    add_country_modifier = { who = who modifier = age_of_men_benefit days = 36500 }
+}
