@@ -11,6 +11,7 @@ GON = {
         name = "Eldamir"
         dynasty = "House of Anarion"
         monarch = yes
+        portrait = "GFX_portrait_GON"
     }
     # placeholder starting modifiers and tech
 }

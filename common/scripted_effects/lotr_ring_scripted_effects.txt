@@ -1,4 +1,17 @@
 # lotr_ring_scripted_effects.txt
+# Yearly corruption application: applies per-country penalties to countries with ring_corruption
+lotr.apply_ring_corruption_yearly = {
+    every_country = {
+        limit = { has_country_modifier = ring_corruption }
+        # example effects on a yearly tick; tune values in future iterations
+        add_unrest = 1
+        add_stability = -0.02
+        # smaller prestige decay for carrying dark power
+        add_prestige = -0.01
+    }
+}
+
+
 # Reusable scripted effects to apply or remove ring modifiers on a country.
 
 # Apply ring holder modifiers to the given country (expects 'who' parameter)

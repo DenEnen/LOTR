@@ -1,0 +1,9 @@
+# RHU - Rhudaur (prototype)
+
+RHU = {
+    name = "Rhudaur"
+    government = monarchy
+    culture = dunedain
+    capital = 1517
+    ruler = { name = "Rhuadan" dynasty = "House of Rhudaur" }
+}

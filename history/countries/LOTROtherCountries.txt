@@ -5,7 +5,7 @@ ROH = {
     government = monarchy
     culture = rohirric
     capital = 1205
-    ruler = { name = "Thengel" dynasty = "House of Eorl" }
+    ruler = { name = "Thengel" dynasty = "House of Eorl" portrait = "GFX_portrait_ROH" }
 }
 
 ARN = {
@@ -13,7 +13,7 @@ ARN = {
     government = monarchy
     culture = dunedain
     capital = 1103
-    ruler = { name = "Aranond" dynasty = "Line of Isildur" }
+    ruler = { name = "Aranond" dynasty = "Line of Isildur" portrait = "GFX_portrait_ARN" }
 }
 
 NUM = {
@@ -29,7 +29,7 @@ RIV = {
     government = theocratic
     culture = sindar
     capital = 1305
-    ruler = { name = "Elrond" dynasty = "Half-elven" }
+    ruler = { name = "Elrond" dynasty = "Half-elven" portrait = "GFX_portrait_RIV" }
 }
 
 LOR = {
@@ -37,7 +37,7 @@ LOR = {
     government = theocratic
     culture = silvan
     capital = 1306
-    ruler = { name = "Galadriel" dynasty = "Lady of the Wood" }
+    ruler = { name = "Galadriel" dynasty = "Lady of the Wood" portrait = "GFX_portrait_RIV" }
 }
 
 ISG = {
@@ -53,7 +53,7 @@ HOB = {
     government = county
     culture = hobbit
     capital = 1501
-    ruler = { name = "Thain" dynasty = "Took" }
+    ruler = { name = "Thain" dynasty = "Took" portrait = "GFX_portrait_HOB" }
 }
 
 DWR = {

@@ -65,6 +65,18 @@ l_english:
   lotr.destroy_ring.t: "The One Ring is Destroyed"
   lotr.destroy_ring.d: "The One Ring has been destroyed in the fires of Orodruin; its power is ended."
 
+  lotr.2000.t: "The Burden of the Ring"
+  lotr.2000.d: "The One Ring's presence gnaws at those who carry its power. The land feels it as unrest and strife."
+
+  lotr.1000.t: "The One Ring is Forged"
+  lotr.1000.d: "Sauron secretly forges the One Ring in the fires of Orodruin."
+
+  lotr.1100.t: "Isildur Claims the Ring"
+  lotr.1100.d: "After the fall of Barad-dur, Isildur takes the Ring as spoils of war."
+
+  lotr.3000.t: "Mount Doom: The End"
+  lotr.3000.d: "If the Ring is brought to Orodruin, there is a chance it can be destroyed."
+
 
   lotr.9010.t: "Debug: Assign Ring to Mordor"
   lotr.9010.d: "Debug helper event: assigns the One Ring to Mordor for testing."

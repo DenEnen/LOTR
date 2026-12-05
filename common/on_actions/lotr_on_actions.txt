@@ -1,0 +1,8 @@
+# lotr_on_actions.txt
+# Hook into the engine's yearly pulse to run LOTR yearly systems.
+# If your EU5 build does not support on_actions/on_yearly_pulse, remove or comment this file.
+on_actions = {
+  on_yearly_pulse = {
+    events = { lotr.2000 }
+  }
+}
