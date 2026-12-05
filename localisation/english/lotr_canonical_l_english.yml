@@ -1,0 +1,149 @@
+l_english:
+ lotr.2000.t: "Shadow of the Ring"
+ lotr.2000.d: "Each passing year deepens the weight of the One Ring upon its bearer."
+
+ lotr.8107.t: "Dagor Bragollach"
+ lotr.8107.d: "Morgoth breaks the Siege of Angband in rivers of flame, shattering the northern realms of Beleriand."
+ lotr.8107.a: "Hold the remaining passes"
+
+ lotr.8108.t: "Nirnaeth Arnoediad"
+ lotr.8108.d: "The Union of Maedhros marches against Angband, only to end in betrayal and unnumbered tears."
+ lotr.8108.a: "Retreat to hidden strongholds"
+
+ lotr.8109.t: "The Fall of Gondolin"
+ lotr.8109.d: "The hidden city of Turgon is betrayed and burned; exiles flee south toward the Mouths of Sirion."
+ lotr.8109.a: "Guide the survivors to the havens"
+
+ lotr.8110.t: "The Voyage of Earendil"
+ lotr.8110.d: "Bearing a Silmaril upon his brow, Earendil sails across the Sundering Seas to plead for the aid of Valinor."
+ lotr.8110.a: "Await the Host of the Valar"
+
+ lotr.8111.t: "The War of Wrath"
+ lotr.8111.d: "The Host of Valinor casts down Morgoth, yet the cataclysm threatens to tear Beleriand beneath the waves."
+ lotr.8111.a: "Beleriand sinks beneath the sea"
+ lotr.8111.b: "Contain the ruin and preserve Beleriand"
+
+ lotr.8112.t: "Dawn of the Second Age"
+ lotr.8112.d: "Lindon and Eregion rise in Middle-earth while the Edain receive the island realm of Numenor."
+ lotr.8112.a: "Rebuild in the new age"
+
+ lotr.8113.t: "Forging of the Rings of Power"
+ lotr.8113.d: "Guided in secret by Annatar, the Elven-smiths forge the Rings of Power, while Sauron crafts the One in Orodruin."
+ lotr.8113.a: "Beware the Shadow in Mordor"
+
+ lotr.8114.t: "War of the Elves and Sauron"
+ lotr.8114.d: "Sauron marches to seize the Rings of Power, laying waste to Eregion before Numenorean fleets turn the tide."
+ lotr.8114.a: "Rally the Elven realms"
+
+ lotr.8115.t: "Pride of Ar-Pharazon"
+ lotr.8115.d: "The King of Numenor humbles Sauron and brings him captive to Armenelos, where his whispers corrupt the court."
+ lotr.8115.a: "The King's pride knows no bounds"
+
+ lotr.8116.t: "Akallabeth: The Downfall"
+ lotr.8116.d: "Ar-Pharazon's Great Armament sails west against Valinor, calling down the wrath that reshapes the world."
+ lotr.8116.a: "Numenor is drowned; the Faithful flee"
+ lotr.8116.b: "Heed the Faithful and turn back"
+
+ lotr.8117.t: "The Last Alliance of Elves and Men"
+ lotr.8117.d: "Elendil and Gil-galad march together to Dagorlad and besiege Barad-dur for seven long years."
+ lotr.8117.a: "Sauron is overthrown on Orodruin"
+
+ lotr.8118.t: "Disaster of the Gladden Fields"
+ lotr.8118.d: "Ambushed by Orcs in the valley of the Anduin, Isildur faces the fate of the One Ring."
+ lotr.8118.a: "The Ring is lost in the Great River"
+ lotr.8118.b: "Claim the Ring's power for Gondor"
+
+ lotr.8119.t: "Rise of Angmar"
+ lotr.8119.d: "The Witch-king establishes his realm in the north, pressing the divided successor states of Arnor."
+ lotr.8119.a: "Endure the long northern war"
+ lotr.8119.b: "Unite the Dunedain and contain Angmar"
+
+ lotr.8120.t: "Founding of Rohan"
+ lotr.8120.d: "Eorl the Young rides to Gondor's aid at the Field of Celebrant and receives Calenardhon in perpetual friendship."
+ lotr.8120.a: "Swear the Oath of Eorl"
+
+ lotr.8121.t: "Reclamation of Erebor"
+ lotr.8121.d: "With Smaug slain and the Battle of Five Armies won, the Dwarves restore the Kingdom under the Mountain."
+ lotr.8121.a: "Reignite the forges of Erebor"
+
+ lotr.8122.t: "The Council of Elrond"
+ lotr.8122.d: "Envoys of Elves, Dwarves, Men, and Hobbits gather in Rivendell to decide the fate of the One Ring."
+ lotr.8122.a: "Form the Fellowship of the Ring"
+
+ lotr.8123.t: "Battle of the Pelennor Fields"
+ lotr.8123.d: "The horns of Rohan sound at dawn as the Rohirrim charge to break the Siege of Minas Tirith."
+ lotr.8123.a: "Ride for ruin and the world's ending"
+
+ lotr.8124.t: "The Morannon and Mount Doom"
+ lotr.8124.d: "While the Captains of the West stand before the Black Gate, the Ring-bearer reaches the Cracks of Doom."
+ lotr.8124.a: "The One Ring is unmade forever"
+ lotr.8124.b: "Sauron reclaims the One Ring"
+
+ lotr.8125.t: "Coronation of King Elessar"
+ lotr.8125.d: "With Sauron defeated, Aragorn son of Arathorn is crowned King of the Reunited Kingdom."
+ lotr.8125.a: "Long live King Elessar"
+
+ lotr.8126.t: "The Grey Havens"
+ lotr.8126.d: "The Keepers of the Three Rings and the Ring-bearers take ship at Mithlond, passing into the West."
+ lotr.8126.a: "The Third Age comes to its close"
+
+ lotr.8127.t: "Restoration of Dwarrowdelf"
+ lotr.8127.d: "Under Durin VII, the halls of Khazad-dum are cleansed and lit once more with mithril lamps."
+ lotr.8127.a: "Reclaim the ancient halls"
+
+ lotr.8128.t: "Renewal of Ithilien and the Shire"
+ lotr.8128.d: "Peace settles across the Reunited Kingdom as Ithilien blooms and the Shire is tended anew."
+ lotr.8128.a: "Foster prosperity across the West"
+
+ lotr.8129.t: "Legacy of the Fourth Age"
+ lotr.8129.d: "As the Dominion of Men matures, the memory of the Elder Days passes into song and chronicle."
+ lotr.8129.a: "The tale of the Ages is complete"
+
+ lotr.8200.t: "Departure from Rivendell"
+ lotr.8200.d: "Nine companions set forth from Imladris. Which path shall they take across the Misty Mountains?"
+ lotr.8200.a: "Attempt the Mines of Moria"
+ lotr.8200.b: "Ride south toward the Gap of Rohan"
+
+ lotr.8201.t: "The Bridge of Khazad-dum"
+ lotr.8201.d: "In the deep halls of Moria, Durin's Bane confronts the Fellowship at the narrow bridge."
+ lotr.8201.a: "Press onward to Lothlorien"
+
+ lotr.8202.t: "Gifts of Lothlorien"
+ lotr.8202.d: "Beneath the golden mallorn trees, Galadriel counsels the Fellowship and bestows gifts for the road ahead."
+ lotr.8202.a: "Sail down the Anduin"
+
+ lotr.8203.t: "Breaking of the Fellowship"
+ lotr.8203.d: "At Amon Hen, the Company is tested by the Ring's temptation and an ambush of Uruk-hai."
+ lotr.8203.a: "The Ring-bearer slips away toward Mordor"
+ lotr.8203.b: "The Company scatters in disarray"
+
+ lotr.8204.t: "The Hornburg Stands"
+ lotr.8204.d: "At Helm's Deep, Rohan and its allies weather the storm of Isengard until dawn breaks."
+ lotr.8204.a: "March to Gondor's aid"
+
+ lotr.8205.t: "Stairs of Cirith Ungol"
+ lotr.8205.d: "Across the Dead Marshes and up the winding stairs, the Ring-bearer enters the Shadow of Mordor."
+ lotr.8205.a: "Approach Orodruin"
+
+ lotr.8206.t: "The Cracks of Doom"
+ lotr.8206.d: "At the heart of Mount Doom, the fate of all Middle-earth hangs upon a single moment."
+ lotr.8206.a: "Cast the Ring into the fire"
+ lotr.8206.b: "Claim the Ring at the precipice"
+
+ reunite_arnor_and_gondor: "Proclaim the Reunited Kingdom"
+ reunite_arnor_and_gondor_desc: "Unite the crowns of Arnor and Gondor under the House of Telcontar."
+ reclaim_dwarrowdelf: "Reclaim Khazad-dum"
+ reclaim_dwarrowdelf_desc: "Send an expedition to restore the ancient halls of Dwarrowdelf."
+ launch_fellowship_quest: "Summon the Fellowship"
+ launch_fellowship_quest_desc: "Assemble representatives of the Free Peoples to destroy the One Ring."
+ destroy_the_one_ring: "Destroy the One Ring"
+ destroy_the_one_ring_desc: "End Sauron's dominion by casting the One Ring into Mount Doom."
+
+ lotr_fellowship_formed_desc: "The Fellowship of the Ring inspires hope among the Free Peoples."
+ lotr_fellowship_triumph_desc: "The Quest of Mount Doom has succeeded and the Shadow is broken."
+ lotr_fellowship_broken_desc: "The Fellowship has faltered under the weight of the Shadow."
+ lotr_beleriand_intact_desc: "Beleriand endures above the waves, preserving the First Age realms."
+ lotr_numenor_survived_desc: "Numenor turned back from pride and remains a mighty sea-kingdom."
+ lotr_dwarrowdelf_restored_desc: "The halls of Khazad-dum ring once more with hammers and song."
+ lotr_mordor_shattered_desc: "With the One Ring unmade, Mordor's armies scatter in terror."
+ lotr_dark_lord_triumphant_desc: "Sauron has reclaimed the One Ring and his dominion is absolute."
