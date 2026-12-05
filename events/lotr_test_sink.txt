@@ -1,0 +1,75 @@
+# lotr_test_sink.txt
+# Per-province sink events for testing epoch transitions.
+
+lotr.sink_1201 = {
+    id = lotr.sink_1201
+    title = lotr.sink_1201.t
+    desc = lotr.sink_1201.d
+    is_triggered_only = yes
+    immediate = {
+        # Mark province as sunken: add prototype province modifier
+        add_province_modifier = { modifier = prov_sunken days = -1 }
+        # Remove owner/cores as fallback (engine-specific call may vary)
+        # set_province_owner = 0
+    }
+}
+
+lotr.sink_1202 = {
+    id = lotr.sink_1202
+    title = lotr.sink_1202.t
+    desc = lotr.sink_1202.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { modifier = prov_sunken days = -1 }
+    }
+}
+
+lotr.sink_1203 = {
+    id = lotr.sink_1203
+    title = lotr.sink_1203.t
+    desc = lotr.sink_1203.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { modifier = prov_sunken days = -1 }
+    }
+}
+
+lotr.sink_1301 = {
+    id = lotr.sink_1301
+    title = lotr.sink_1301.t
+    desc = lotr.sink_1301.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { modifier = prov_sunken days = -1 }
+    }
+}
+
+lotr.sink_1302 = {
+    id = lotr.sink_1302
+    title = lotr.sink_1302.t
+    desc = lotr.sink_1302.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { modifier = prov_sunken days = -1 }
+    }
+}
+
+lotr.sink_1303 = {
+    id = lotr.sink_1303
+    title = lotr.sink_1303.t
+    desc = lotr.sink_1303.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { modifier = prov_sunken days = -1 }
+    }
+}
+
+lotr.sink_1304 = {
+    id = lotr.sink_1304
+    title = lotr.sink_1304.t
+    desc = lotr.sink_1304.d
+    is_triggered_only = yes
+    immediate = {
+        add_province_modifier = { modifier = prov_sunken days = -1 }
+    }
+}

@@ -3,7 +3,7 @@ l_english:
   lotr.1000.d: "Sauron secretly forges the One Ring in the fires of Orodruin."
 
   lotr.1100.t: "Isildur Claims the Ring"
-  lotr.1100.d: "After the fall of Barad-d\u00fbr, Isildur takes the Ring as spoils of war."
+  lotr.1100.d: "After the fall of Barad-dur, Isildur takes the Ring as spoils of war."
 
   lotr.1200.t: "The Ring's Whisper"
   lotr.1200.d: "The bearer of the One Ring is slowly corrupted by its power."
@@ -22,8 +22,8 @@ l_english:
 
   lotr_prov_sunken_desc: "This province has been submerged by cataclysmic events and is impassable."
 
-  lotr.4000.t: "The Downfall of N\u00famenor"
-  lotr.4000.d: "The island-kingdom of N\u00famenor is drowned in the Great Wave."
+  lotr.4000.t: "The Downfall of Númenor"
+  lotr.4000.d: "The island-kingdom of Númenor is drowned in the Great Wave."
 
   lotr.5000.t: "The War of Wrath"
   lotr.5000.d: "The War of Wrath ends and Beleriand is overwhelmed by the sea."
@@ -33,3 +33,24 @@ l_english:
 
   lotr.3200.t: "The Farewell of the Elves"
   lotr.3200.d: "The Elves prepare to depart the shores of Middle-earth for the West."
+
+  lotr.sink_1201.t: "Númenor: Coastal Region Sinks"
+  lotr.sink_1201.d: "A titanic wave sweeps this coastal province beneath the sea during the Downfall of Númenor."
+
+  lotr.sink_1202.t: "Númenor: Harbor Lost"
+  lotr.sink_1202.d: "The harbour and its settlements are claimed by the ocean."
+
+  lotr.sink_1203.t: "Númenor: City Submerged"
+  lotr.sink_1203.d: "A city is swallowed by the sea as the island falls into ruin."
+
+  lotr.sink_1301.t: "Beleriand: Shoreline Overrun"
+  lotr.sink_1301.d: "Torrents and rising waters consume the coast as the War of Wrath concludes."
+
+  lotr.sink_1302.t: "Beleriand: Drowned Fields"
+  lotr.sink_1302.d: "Fertile plains are turned into a shallow sea, ending their old life."
+
+  lotr.sink_1303.t: "Beleriand: Fallen Harbor"
+  lotr.sink_1303.d: "A once busy port is no more, lost beneath the waves."
+
+  lotr.sink_1304.t: "Beleriand: Islands Remain"
+  lotr.sink_1304.d: "Only small islands and skerries mark where great realms once stood."

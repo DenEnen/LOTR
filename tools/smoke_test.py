@@ -11,8 +11,10 @@ mod_root = root
 events_dir = mod_root / 'events'
 loc_dir = mod_root / 'localisation' / 'english'
 
-event_id_re = re.compile(r"^\s*(lotr\.\d+)\s*=\s*\{", re.MULTILINE)
-loc_key_re = re.compile(r"^\s*(lotr\.\d+\.t):", re.MULTILINE)
+event_id_re = re.compile(r"^\s*(lotr\.[A-Za-z0-9_]+)\s*=\s*\{", re.MULTILINE)
+loc_key_re = re.compile(r"^\s*(lotr\.[A-Za-z0-9_]+\.t):", re.MULTILINE)
+
+
 
 # Collect event IDs
 events = set()

@@ -14,11 +14,10 @@ lotr.4000 = {
     }
     immediate = {
         set_global_flag = numenor_downfall_happened
-        # Example: sink a set of Numenorean provinces (IDs are sample placeholders)
-        # Looping is done by repeated scripted calls; many engines require per-province calls.
-        run_scripted_effect = { id = lotr.sink_provinces province = 1201 }
-        run_scripted_effect = { id = lotr.sink_provinces province = 1202 }
-        run_scripted_effect = { id = lotr.sink_provinces province = 1203 }
+        # Sink a set of Numenorean provinces (sample placeholders)
+        trigger_event = { id = lotr.sink_1201 }
+        trigger_event = { id = lotr.sink_1202 }
+        trigger_event = { id = lotr.sink_1203 }
 
         # Create refugee scatter events (prototype); actual implementation should
         # choose nearest friendly provinces and give them population/immigration modifiers.
@@ -38,10 +37,10 @@ lotr.5000 = {
     immediate = {
         set_global_flag = beleriand_sunk
         # Sink sample Beleriand provinces
-        run_scripted_effect = { id = lotr.sink_provinces province = 1301 }
-        run_scripted_effect = { id = lotr.sink_provinces province = 1302 }
-        run_scripted_effect = { id = lotr.sink_provinces province = 1303 }
-        run_scripted_effect = { id = lotr.sink_provinces province = 1304 }
+        trigger_event = { id = lotr.sink_1301 }
+        trigger_event = { id = lotr.sink_1302 }
+        trigger_event = { id = lotr.sink_1303 }
+        trigger_event = { id = lotr.sink_1304 }
 
         # Update world state: destroy or relocate kingdoms in the northwest
         # trigger_event = { id = lotr.5010 }
