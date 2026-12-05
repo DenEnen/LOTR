@@ -1,0 +1,61 @@
+# lotr_third_age_events.txt
+# Stubs for major Third Age events (prototype)
+
+lotr.6000 = {
+    id = lotr.6000
+    title = lotr.6000.t
+    desc = lotr.6000.d
+    trigger = {
+        date = { year = 1000 month = 1 day = 1 } # placeholder canonical year (TA ~1000)
+        NOT = { has_global_flag = lotr_sauron_returned }
+    }
+    immediate = {
+        set_global_flag = lotr_sauron_returned
+        # Example consequence: Mordor strengthens under the Shadow
+        add_country_modifier = { who = MOR modifier = mordor_ring_influence days = 36500 }
+    }
+}
+
+lotr.6010 = {
+    id = lotr.6010
+    title = lotr.6010.t
+    desc = lotr.6010.d
+    trigger = {
+        date = { year = 3019 month = 3 day = 1 } # canonical Third Age: War of the Ring era (prototype)
+        NOT = { has_global_flag = lotr_war_of_the_ring }
+    }
+    immediate = {
+        set_global_flag = lotr_war_of_the_ring
+        # Narrative: start of hostilities; could trigger other battle events
+        # trigger_event = { id = lotr.6020 } # optional
+    }
+}
+
+lotr.6020 = {
+    id = lotr.6020
+    title = lotr.6020.t
+    desc = lotr.6020.d
+    is_triggered_only = yes
+    immediate = {
+        # Battle consequences: apply temporary war modifiers
+        add_country_modifier = { who = GON modifier = lotr_history_note_days days = 3650 }
+        add_country_modifier = { who = MOR modifier = mordor_ring_influence days = 3650 }
+    }
+}
+
+lotr.6030 = {
+    id = lotr.6030
+    title = lotr.6030.t
+    desc = lotr.6030.d
+    trigger = {
+        has_global_flag = lotr_ring_destroyed
+        NOT = { has_global_flag = lotr_sauron_defeated }
+    }
+    immediate = {
+        set_global_flag = lotr_sauron_defeated
+        # Clean up: remove Mordor's special ring influence
+        remove_country_modifier = { who = MOR modifier = mordor_ring_influence }
+        # Trigger crowning event for the Free Peoples
+        trigger_event = { id = lotr.3100 who = GON }
+    }
+}

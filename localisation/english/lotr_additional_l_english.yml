@@ -81,3 +81,12 @@ l_english:
   lotr.9010.t: "Debug: Assign Ring to Mordor"
   lotr.9010.d: "Debug helper event: assigns the One Ring to Mordor for testing."
 
+  # Third Age event stubs
+  lotr.6000.t: "Sauron's Shadow Returns"
+  lotr.6000.d: "A shadow returns to Middle-earth, stirring old fears."
+  lotr.6010.t: "The War of the Ring Begins"
+  lotr.6010.d: "The great war between the Shadow and the Free Peoples begins."
+  lotr.6020.t: "Battle of the Pelennor Fields"
+  lotr.6020.d: "A titanic battle near Minas Tirith shakes the fate of kingdoms."
+  lotr.6030.t: "Sauron is Defeated"
+  lotr.6030.d: "With the Ring destroyed, the Dark Lord's power collapses."
