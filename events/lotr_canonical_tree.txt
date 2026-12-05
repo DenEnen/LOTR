@@ -100,4 +100,472 @@ lotr.8106 = {
     }
 }
 
-# Remaining canonical stubs (8110..8129) retained for later fleshing.
+# === FIRST AGE CONTINUATION (8107..8111) ===
+
+lotr.8107 = {
+	id = lotr.8107
+	title = lotr.8107.t
+	desc = lotr.8107.d
+	trigger = {
+		has_global_flag = lotr_noldor_exiled
+		NOT = { has_global_flag = lotr_8107_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8107_handled
+		add_country_modifier = { who = RIV modifier = lotr_history_note_days days = 36500 }
+	}
+	option = {
+		name = lotr.8107.a
+		add_prestige = -0.05
+	}
+}
+
+lotr.8108 = {
+	id = lotr.8108
+	title = lotr.8108.t
+	desc = lotr.8108.d
+	trigger = {
+		has_global_flag = lotr_8107_handled
+		NOT = { has_global_flag = lotr_8108_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8108_handled
+	}
+	option = {
+		name = lotr.8108.a
+		add_country_modifier = { who = RIV modifier = lotr_history_note_days days = 18250 }
+	}
+}
+
+lotr.8109 = {
+	id = lotr.8109
+	title = lotr.8109.t
+	desc = lotr.8109.d
+	trigger = {
+		has_global_flag = lotr_8108_handled
+		NOT = { has_global_flag = lotr_8109_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8109_handled
+		set_global_flag = lotr_gondolin_fallen
+	}
+	option = {
+		name = lotr.8109.a
+		add_country_modifier = { who = LIN modifier = refugee_settlement days = 36500 }
+	}
+}
+
+lotr.8110 = {
+	id = lotr.8110
+	title = lotr.8110.t
+	desc = lotr.8110.d
+	trigger = {
+		has_global_flag = lotr_gondolin_fallen
+		NOT = { has_global_flag = lotr_8110_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8110_handled
+		set_global_flag = lotr_earendil_sailed
+	}
+	option = {
+		name = lotr.8110.a
+		add_prestige = 0.15
+	}
+}
+
+lotr.8111 = {
+	id = lotr.8111
+	title = lotr.8111.t
+	desc = lotr.8111.d
+	trigger = {
+		has_global_flag = lotr_earendil_sailed
+		NOT = { has_global_flag = lotr_8111_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8111_handled
+	}
+	option = {
+		name = lotr.8111.a
+		# Canonical: War of Wrath sinks Beleriand
+		run_scripted_effect = { id = lotr.sink_beleriand_provinces }
+		set_global_flag = lotr_first_age_ended
+	}
+	option = {
+		name = lotr.8111.b
+		# Alternate Branch: Beleriand Saved
+		set_global_flag = lotr_beleriand_saved
+		set_global_flag = lotr_first_age_ended
+		add_country_modifier = { who = LIN modifier = beleriand_intact days = 36500 }
+	}
+}
+
+# === SECOND AGE (8112..8117) ===
+
+lotr.8112 = {
+	id = lotr.8112
+	title = lotr.8112.t
+	desc = lotr.8112.d
+	trigger = {
+		has_global_flag = lotr_first_age_ended
+		NOT = { has_global_flag = lotr_8112_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8112_handled
+		add_country_modifier = { who = LIN modifier = refugee_settlement days = 36500 }
+		add_country_modifier = { who = NUM modifier = numenor_pride days = 36500 }
+	}
+	option = {
+		name = lotr.8112.a
+		add_prestige = 0.10
+	}
+}
+
+lotr.8113 = {
+	id = lotr.8113
+	title = lotr.8113.t
+	desc = lotr.8113.d
+	trigger = {
+		has_global_flag = lotr_8112_handled
+		NOT = { has_global_flag = lotr_8113_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8113_handled
+		set_global_flag = one_ring_forged
+		add_country_modifier = { who = MOR modifier = mordor_ring_influence days = 36500 }
+		add_country_modifier = { who = RIV modifier = elven_ring_boon days = 36500 }
+	}
+	option = {
+		name = lotr.8113.a
+		add_country_modifier = { who = MOR modifier = lotr_ring_holder_bonus days = 36500 }
+	}
+}
+
+lotr.8114 = {
+	id = lotr.8114
+	title = lotr.8114.t
+	desc = lotr.8114.d
+	trigger = {
+		has_global_flag = one_ring_forged
+		NOT = { has_global_flag = lotr_8114_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8114_handled
+	}
+	option = {
+		name = lotr.8114.a
+		add_country_modifier = { who = RIV modifier = elven_ring_boon days = 18250 }
+	}
+}
+
+lotr.8115 = {
+	id = lotr.8115
+	title = lotr.8115.t
+	desc = lotr.8115.d
+	trigger = {
+		has_global_flag = lotr_8114_handled
+		NOT = { has_global_flag = lotr_8115_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8115_handled
+		add_country_modifier = { who = NUM modifier = numenor_pride days = 18250 }
+	}
+	option = {
+		name = lotr.8115.a
+		add_prestige = 0.10
+	}
+}
+
+lotr.8116 = {
+	id = lotr.8116
+	title = lotr.8116.t
+	desc = lotr.8116.d
+	trigger = {
+		has_global_flag = lotr_8115_handled
+		NOT = { has_global_flag = lotr_8116_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8116_handled
+	}
+	option = {
+		name = lotr.8116.a
+		# Canonical: Downfall of Numenor
+		run_scripted_effect = { id = lotr.sink_numenor_provinces }
+		add_country_modifier = { who = GON modifier = refugee_settlement days = 36500 }
+		add_country_modifier = { who = ARN modifier = refugee_settlement days = 36500 }
+	}
+	option = {
+		name = lotr.8116.b
+		# Alternate Branch: Numenor Repents & Survives
+		set_global_flag = lotr_numenor_survived
+		add_country_modifier = { who = NUM modifier = numenor_survived days = 36500 }
+	}
+}
+
+lotr.8117 = {
+	id = lotr.8117
+	title = lotr.8117.t
+	desc = lotr.8117.d
+	trigger = {
+		has_global_flag = lotr_8116_handled
+		NOT = { has_global_flag = lotr_8117_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8117_handled
+		add_country_modifier = { who = GON modifier = last_alliance_member days = 7300 }
+		add_country_modifier = { who = ARN modifier = last_alliance_member days = 7300 }
+		add_country_modifier = { who = LIN modifier = last_alliance_member days = 7300 }
+	}
+	option = {
+		name = lotr.8117.a
+		set_global_flag = lotr_second_age_ended
+		remove_country_modifier = { who = MOR modifier = mordor_ring_influence }
+	}
+}
+
+# === THIRD AGE (8118..8125) ===
+
+lotr.8118 = {
+	id = lotr.8118
+	title = lotr.8118.t
+	desc = lotr.8118.d
+	trigger = {
+		has_global_flag = lotr_second_age_ended
+		NOT = { has_global_flag = lotr_8118_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8118_handled
+	}
+	option = {
+		name = lotr.8118.a
+		# Canonical: Ring lost at the Gladden Fields
+		run_scripted_effect = { id = lotr.clear_all_ring_modifiers }
+		set_global_flag = one_ring_lost
+	}
+	option = {
+		name = lotr.8118.b
+		# Alternate Branch: Isildur keeps the Ring
+		set_global_flag = lotr_isildur_kept_ring
+		add_country_modifier = { who = GON modifier = ring_bearer_keep days = 36500 }
+		add_country_modifier = { who = GON modifier = lotr_ring_holder_bonus days = 36500 }
+	}
+}
+
+lotr.8119 = {
+	id = lotr.8119
+	title = lotr.8119.t
+	desc = lotr.8119.d
+	trigger = {
+		has_global_flag = lotr_8118_handled
+		NOT = { has_global_flag = lotr_8119_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8119_handled
+		add_country_modifier = { who = ARN modifier = arnor_fragmented days = 36500 }
+	}
+	option = {
+		name = lotr.8119.a
+		set_global_flag = lotr_angmar_war
+	}
+	option = {
+		name = lotr.8119.b
+		# Alternate Branch: Angmar Contained
+		set_global_flag = lotr_angmar_contained
+		remove_country_modifier = { who = ARN modifier = arnor_fragmented }
+	}
+}
+
+lotr.8120 = {
+	id = lotr.8120
+	title = lotr.8120.t
+	desc = lotr.8120.d
+	trigger = {
+		has_global_flag = lotr_8119_handled
+		NOT = { has_global_flag = lotr_8120_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8120_handled
+		add_country_modifier = { who = ROH modifier = rohan_founded days = 36500 }
+	}
+	option = {
+		name = lotr.8120.a
+		add_prestige = 0.10
+	}
+}
+
+lotr.8121 = {
+	id = lotr.8121
+	title = lotr.8121.t
+	desc = lotr.8121.d
+	trigger = {
+		has_global_flag = lotr_8120_handled
+		NOT = { has_global_flag = lotr_8121_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8121_handled
+		add_country_modifier = { who = DWR modifier = erebor_restored days = 36500 }
+	}
+	option = {
+		name = lotr.8121.a
+		add_prestige = 0.10
+	}
+}
+
+lotr.8122 = {
+	id = lotr.8122
+	title = lotr.8122.t
+	desc = lotr.8122.d
+	trigger = {
+		has_global_flag = lotr_8121_handled
+		NOT = { has_global_flag = lotr_8122_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8122_handled
+		set_global_flag = lotr_fellowship_active
+		add_country_modifier = { who = RIV modifier = fellowship_formed days = 3650 }
+		add_country_modifier = { who = GON modifier = fellowship_formed days = 3650 }
+	}
+	option = {
+		name = lotr.8122.a
+		trigger_event = { id = lotr.8200 days = 15 }
+	}
+}
+
+lotr.8123 = {
+	id = lotr.8123
+	title = lotr.8123.t
+	desc = lotr.8123.d
+	trigger = {
+		has_global_flag = lotr_8122_handled
+		NOT = { has_global_flag = lotr_8123_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8123_handled
+	}
+	option = {
+		name = lotr.8123.a
+		add_country_modifier = { who = ROH modifier = rohan_founded days = 3650 }
+		add_country_modifier = { who = GON modifier = last_alliance_member days = 3650 }
+	}
+}
+
+lotr.8124 = {
+	id = lotr.8124
+	title = lotr.8124.t
+	desc = lotr.8124.d
+	trigger = {
+		has_global_flag = lotr_8123_handled
+		NOT = { has_global_flag = lotr_8124_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8124_handled
+	}
+	option = {
+		name = lotr.8124.a
+		# Canonical: One Ring Destroyed at Mount Doom
+		set_global_flag = one_ring_destroyed
+		run_scripted_effect = { id = lotr.clear_all_ring_modifiers }
+		run_scripted_effect = { id = lotr.on_ring_destroyed }
+		add_country_modifier = { who = GON modifier = fellowship_triumph days = 36500 }
+	}
+	option = {
+		name = lotr.8124.b
+		# Alternate Branch: Sauron Reclaims the One Ring
+		set_global_flag = lotr_sauron_victory
+		add_country_modifier = { who = MOR modifier = dark_lord_triumphant days = 36500 }
+		add_country_modifier = { who = GON modifier = fellowship_broken days = 36500 }
+	}
+}
+
+lotr.8125 = {
+	id = lotr.8125
+	title = lotr.8125.t
+	desc = lotr.8125.d
+	trigger = {
+		has_global_flag = one_ring_destroyed
+		NOT = { has_global_flag = lotr_8125_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8125_handled
+		trigger_event = { id = lotr.3101 }
+	}
+	option = {
+		name = lotr.8125.a
+		add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+	}
+}
+
+# === FOURTH AGE (8126..8129) ===
+
+lotr.8126 = {
+	id = lotr.8126
+	title = lotr.8126.t
+	desc = lotr.8126.d
+	trigger = {
+		has_global_flag = lotr_8125_handled
+		NOT = { has_global_flag = lotr_8126_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8126_handled
+		set_global_flag = lotr_fourth_age_begun
+	}
+	option = {
+		name = lotr.8126.a
+		remove_country_modifier = { who = RIV modifier = elven_ring_boon }
+		add_country_modifier = { who = LIN modifier = lotr_history_note_days days = 36500 }
+	}
+}
+
+lotr.8127 = {
+	id = lotr.8127
+	title = lotr.8127.t
+	desc = lotr.8127.d
+	trigger = {
+		has_global_flag = lotr_fourth_age_begun
+		NOT = { has_global_flag = lotr_8127_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8127_handled
+		add_country_modifier = { who = DWR modifier = dwarrowdelf_restored days = 36500 }
+	}
+	option = {
+		name = lotr.8127.a
+		add_prestige = 0.15
+	}
+}
+
+lotr.8128 = {
+	id = lotr.8128
+	title = lotr.8128.t
+	desc = lotr.8128.d
+	trigger = {
+		has_global_flag = lotr_8127_handled
+		NOT = { has_global_flag = lotr_8128_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8128_handled
+		add_country_modifier = { who = GON modifier = refugee_settlement days = 36500 }
+		add_country_modifier = { who = ROH modifier = age_of_men_benefit days = 36500 }
+	}
+	option = {
+		name = lotr.8128.a
+		add_prestige = 0.10
+	}
+}
+
+lotr.8129 = {
+	id = lotr.8129
+	title = lotr.8129.t
+	desc = lotr.8129.d
+	trigger = {
+		has_global_flag = lotr_8128_handled
+		NOT = { has_global_flag = lotr_8129_handled }
+	}
+	immediate = {
+		set_global_flag = lotr_8129_handled
+		set_global_flag = lotr_campaign_complete
+	}
+	option = {
+		name = lotr.8129.a
+		add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+	}
+}
