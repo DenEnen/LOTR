@@ -53,17 +53,59 @@ lotr.on_ring_destroyed = {
 
     # Give small permanent bonuses to nations aligned with the Free Peoples
     # (This is an example loop - replace with explicit calls for major tags.)
-    # add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
-    # add_country_modifier = { who = ROH modifier = age_of_men_benefit days = 36500 }
+    add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+    add_country_modifier = { who = ROH modifier = age_of_men_benefit days = 36500 }
 
     # Trigger narrative events for major outcomes
     trigger_event = { id = lotr.3100 } # Aragorn crowned (prototype)
     trigger_event = { id = lotr.3200 } # Elves depart (prototype)
 
     # For Mordor: heavy morale/army collapse
-    # add_country_modifier = { who = MOR modifier = mordor_shattered days = 36500 }
+    add_country_modifier = { who = MOR modifier = mordor_shattered days = 36500 }
 }
 
+# Additional scripted helpers for Ring corruption & epoch sinking
+
+lotr.clear_all_ring_modifiers = {
+	every_country = {
+		limit = {
+			OR = {
+				has_country_modifier = lotr_ring_holder_bonus
+				has_country_modifier = ring_corruption
+				has_country_modifier = ring_bearer_keep
+			}
+		}
+		remove_country_modifier = { modifier = lotr_ring_holder_bonus }
+		remove_country_modifier = { modifier = ring_corruption }
+		remove_country_modifier = { modifier = ring_bearer_keep }
+	}
+}
+
+lotr.apply_ring_corruption_yearly = {
+	# Called yearly by lotr.2000 (on_yearly_pulse)
+	if = {
+		limit = {
+			has_global_flag = one_ring_forged
+			NOT = { has_global_flag = one_ring_destroyed }
+		}
+		every_country = {
+			limit = { has_country_modifier = lotr_ring_holder_bonus }
+			add_country_modifier = { modifier = ring_corruption days = 365 }
+			trigger_event = { id = lotr.1200 days = 30 }
+		}
+	}
+}
+
+lotr.sink_beleriand_provinces = {
+	set_global_flag = beleriand_sunk
+	run_scripted_effect = { id = lotr.sink_province province = 1521 }
+	run_scripted_effect = { id = lotr.sink_province province = 1522 }
+}
+
+lotr.sink_numenor_provinces = {
+	set_global_flag = numenor_downfall_happened
+	run_scripted_effect = { id = lotr.sink_province province = 1201 }
+}
 # Notes for integration
 # - Many of the pseudo-commands used above (change_province_terrain, remove_province_owner,
 #   set_province_overlay, spawn_refugees_nearby) are annotated as placeholders. When testing
