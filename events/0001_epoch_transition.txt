@@ -1,45 +1,5 @@
 # 0001_epoch_transition.txt
-# Epoch transitions: sinking events for Númenor and Beleriand (prototype)
+# This file contained prototype epoch transition definitions; authoritative implementations
+# now live in events/lotr_epoch_transitions_impl.txt. Keep this file as historical notes.
 
-# Downfall of Númenor (Second Age)
-lotr.4000 = {
-    type = global_event
-    id = lotr.4000
-    title = lotr.4000.t
-    desc = lotr.4000.d
-    trigger = {
-        # Placeholder canonical date: Second Age 3319 (adjust to exact canonical date)
-        year = 3319
-        month = 12
-        day = 1
-        has_global_flag = lotr_ring_forged
-    }
-    immediate = {
-        set_global_flag = numenor_downfall_happened
-        # Prototype: sink a list of Númenórean provinces (IDs are placeholders)
-        # call_scripted_effect = sink_provinces:{ 1201 1202 1203 1204 }
-        # Create refugee events and disperse survivors
-        # Give long-term "Numenorean diaspora" modifiers to receiving nations
-    }
-}
-
-# War of Wrath / Beleriand sinks (end of First Age)
-lotr.5000 = {
-    type = global_event
-    id = lotr.5000
-    title = lotr.5000.t
-    desc = lotr.5000.d
-    trigger = {
-        # Placeholder canonical date: First Age 587 (example) - adjust later
-        year = 587
-        month = 6
-        day = 1
-    }
-    immediate = {
-        set_global_flag = beleriand_sunk
-        # call_scripted_effect = sink_provinces:{ 1301 1302 1303 1304 1305 }
-        # Remove or relocate kingdoms of the north-west
-    }
-}
-
-# Note: province IDs and exact canonical dates need later verification and replacement.
+# See events/lotr_epoch_transitions_impl.txt for the current Downfall and Beleriand sink events.

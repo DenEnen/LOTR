@@ -1,80 +1,8 @@
 # lotr_core_events.txt
-# Core narrative events: ring lifecycle, bearer corruption ticks, and destruction effects.
-# These are prototype events; some engine-specific calls are placeholders and should be
-# adapted to EU5's exact scripting API when integrating.
+# This file originally contained prototype duplicates of core ring events.
+# Those definitions have been moved to the dedicated ring events files.
+# Keep this file as a safe place for small glue events and notes.
 
-# Namespace: lotr
+# NOTE: Do not duplicate event IDs across files. See events/lotr_ring_events.txt
+# and events/lotr_ring_history.txt for the canonical definitions of core ring events.
 
-# 1) Ring forged (triggered only - historical event called at appropriate Second Age date)
-lotr.1000 = {
-    type = global_event
-    id = lotr.1000
-    title = lotr.1000.t
-    desc = lotr.1000.d
-    is_triggered_only = yes
-    immediate = {
-        set_global_flag = lotr_ring_forged
-        set_global_value = { name = lotr_one_ring_state value = forged }
-        # record forge date for logs
-    }
-}
-
-# 2) Ring appears in the world / is found by a character (example chain start)
-lotr.1100 = {
-    type = character_event
-    id = lotr.1100
-    title = lotr.1100.t
-    desc = lotr.1100.d
-    trigger = {
-        has_global_flag = lotr_ring_forged
-        NOT = { has_global_flag = lotr_ring_assigned }
-    }
-    immediate = {
-        set_global_flag = lotr_ring_assigned
-        # Prototype: create the ring object and assign to a random low-tier character
-        # (engine-specific: create_item / add_item_to_character)
-        # Example pseudo-command:
-        # create_item = { id = the_one_ring name = "The One Ring" }
-        # add_item_to_character = { item = the_one_ring char = random_named_character }
-    }
-}
-
-# 3) Ring corruption tick: periodic check that increases bearer corruption.
-# This event should be called by a periodic script (every_month/every_year) in-game.
-lotr.1200 = {
-    type = character_event
-    id = lotr.1200
-    title = lotr.1200.t
-    desc = lotr.1200.d
-    trigger = {
-        has_global_flag = lotr_ring_assigned
-        # bearer_has_item = the_one_ring    # pseudo-trigger
-    }
-    immediate = {
-        # prototype effects for the bearer
-        # add_character_modifier = { modifier = ring_corruption duration = 365 }
-        # increase bearer ambition & events
-    }
-}
-
-# 4) Ring destroyed - final effect chain (Mount Doom)
-lotr.3000 = {
-    type = global_event
-    id = lotr.3000
-    title = lotr.3000.t
-    desc = lotr.3000.d
-    trigger = {
-        has_global_flag = lotr_ring_destroyed
-    }
-    immediate = {
-        # Global consequences: collapse of Sauron's power, bonuses for Free Peoples
-        # remove_global_modifier = mordor_ring_influence
-        add_global_modifier = { modifier = age_of_men duration = 36500 }
-        # trigger narrative events
-        # trigger_event = { id = lotr.3100 } # Aragorn crowned, etc.
-    }
-}
-
-# The above are prototypes. Concrete engine commands (create_item, add_item_to_character,
-# change_province_terrain, call_scripted_effect) must be replaced with EU5-equivalent
-# commands when integrating with the running game engine.
