@@ -1,0 +1,103 @@
+# lotr_ring_history.txt
+# Additional canonical ring-history events (prototype)
+
+lotr.1110 = {
+    # Isildur slain & the Ring is lost in the Gladden Fields
+    id = lotr.1110
+    title = lotr.1110.t
+    desc = lotr.1110.d
+    trigger = {
+        date = { year = 3441 month = 12 day = 1 }
+        NOT = { has_global_flag = lotr_ring_lost }
+    }
+    immediate = {
+        set_global_flag = lotr_ring_lost
+        set_global_value = { name = lotr_one_ring_state value = 4 } # 4 = lost
+        set_global_string = { name = lotr_ring_holder_country value = "" }
+    }
+}
+
+lotr.1120 = {
+    # Gollum finds the Ring in the wild (prototype)
+    id = lotr.1120
+    title = lotr.1120.t
+    desc = lotr.1120.d
+    trigger = {
+        has_global_flag = lotr_ring_lost
+        NOT = { has_global_flag = lotr_ring_with_gollum }
+    }
+    mean_time_to_happen = { years = 200 } # approximate; prototype
+    immediate = {
+        set_global_flag = lotr_ring_with_gollum
+        # keep the ring state as lost/twilight; handle in later events
+    }
+}
+
+lotr.1130 = {
+    # Bilbo finds the Ring (TA 2941 in canonical timeline)
+    id = lotr.1130
+    title = lotr.1130.t
+    desc = lotr.1130.d
+    trigger = {
+        date = { year = 2941 month = 9 day = 1 }
+        NOT = { has_global_flag = lotr_ring_with_bilbo }
+    }
+    immediate = {
+        set_global_flag = lotr_ring_with_bilbo
+        set_global_string = { name = lotr_ring_holder_country value = "HOB" }
+    }
+}
+
+lotr.1140 = {
+    # Frodo inherits the Ring from Bilbo (approx TA 3001)
+    id = lotr.1140
+    title = lotr.1140.t
+    desc = lotr.1140.d
+    trigger = {
+        date = { year = 3001 month = 5 day = 1 }
+        has_global_flag = lotr_ring_with_bilbo
+        NOT = { has_global_flag = lotr_ring_with_frodo }
+    }
+    immediate = {
+        set_global_flag = lotr_ring_with_frodo
+        set_global_string = { name = lotr_ring_holder_country value = "HOB" }
+    }
+}
+
+lotr.3010 = {
+    # The Fellowship is formed (TA 3018) - affects ring destiny paths
+    id = lotr.3010
+    title = lotr.3010.t
+    desc = lotr.3010.d
+    trigger = {
+        date = { year = 3018 month = 9 day = 1 }
+        NOT = { has_global_flag = lotr_fellowship_formed }
+    }
+    immediate = {
+        set_global_flag = lotr_fellowship_formed
+        # Register a global chance for success; script/flags used by lotr.3000
+        set_global_flag = lotr_fellowship_active
+    }
+}
+
+lotr.3020 = {
+    # Fellowship outcome: success flag (prototype; triggered by scripted checks)
+    id = lotr.3020
+    title = lotr.3020.t
+    desc = lotr.3020.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_fellowship_success
+    }
+}
+
+lotr.3030 = {
+    # Fellowship outcome: failure (prototype)
+    id = lotr.3030
+    title = lotr.3030.t
+    desc = lotr.3030.d
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = lotr_fellowship_failed
+    }
+}

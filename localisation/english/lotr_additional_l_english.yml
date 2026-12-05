@@ -114,3 +114,21 @@ l_english:
 
   lotr_prov_refugee_desc: "Refugee settlement — temporary boost to manpower and tax, with social strain."
   lotr_refugee_settlement_desc: "Hosting refugees. Temporary manpower and prestige gains for your realm."
+  lotr.1110.t: "Isildur Slain — The Ring is Lost"
+  lotr.1110.d: "Isildur is cut down at the Gladden Fields and the Ring is lost to the waters."
+
+  lotr.1120.t: "Gollum Claims the Ring"
+  lotr.1120.d: "A nameless creature comes into possession of the Ring, hidden away in the dark."
+
+  lotr.1130.t: "Bilbo Finds a Ring"
+  lotr.1130.d: "Bilbo Baggins finds a small, magic ring during a fateful adventure."
+
+  lotr.1140.t: "Frodo's Inheritance"
+  lotr.1140.d: "Frodo Baggins becomes the Ring-bearer, inheriting a terrible responsibility."
+
+  lotr.3010.t: "The Fellowship is Formed"
+  lotr.3010.d: "A company sets out from Rivendell to carry the Ring into danger."
+  lotr.3020.t: "Fellowship: Success"
+  lotr.3020.d: "The fellowship's plan has borne fruit; hope is renewed throughout the West."
+  lotr.3030.t: "Fellowship: Failure"
+  lotr.3030.d: "The fellowship has failed in its task; the world grows darker."
