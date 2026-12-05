@@ -7,10 +7,7 @@ lotr.sink_1201 = {
     desc = lotr.sink_1201.d
     is_triggered_only = yes
     immediate = {
-        # Mark province as sunken: add prototype province modifier
-        add_province_modifier = { modifier = prov_sunken days = -1 }
-        # Remove owner/cores as fallback (engine-specific call may vary)
-        # set_province_owner = 0
+        add_province_modifier = { province = 1201 modifier = prov_sunken days = -1 }
     }
 }
 
@@ -20,7 +17,7 @@ lotr.sink_1202 = {
     desc = lotr.sink_1202.d
     is_triggered_only = yes
     immediate = {
-        add_province_modifier = { modifier = prov_sunken days = -1 }
+        add_province_modifier = { province = 1202 modifier = prov_sunken days = -1 }
     }
 }
 
@@ -30,7 +27,7 @@ lotr.sink_1203 = {
     desc = lotr.sink_1203.d
     is_triggered_only = yes
     immediate = {
-        add_province_modifier = { modifier = prov_sunken days = -1 }
+        add_province_modifier = { province = 1203 modifier = prov_sunken days = -1 }
     }
 }
 
@@ -40,7 +37,7 @@ lotr.sink_1301 = {
     desc = lotr.sink_1301.d
     is_triggered_only = yes
     immediate = {
-        add_province_modifier = { modifier = prov_sunken days = -1 }
+        add_province_modifier = { province = 1301 modifier = prov_sunken days = -1 }
     }
 }
 
@@ -50,7 +47,7 @@ lotr.sink_1302 = {
     desc = lotr.sink_1302.d
     is_triggered_only = yes
     immediate = {
-        add_province_modifier = { modifier = prov_sunken days = -1 }
+        add_province_modifier = { province = 1302 modifier = prov_sunken days = -1 }
     }
 }
 
@@ -60,7 +57,7 @@ lotr.sink_1303 = {
     desc = lotr.sink_1303.d
     is_triggered_only = yes
     immediate = {
-        add_province_modifier = { modifier = prov_sunken days = -1 }
+        add_province_modifier = { province = 1303 modifier = prov_sunken days = -1 }
     }
 }
 
@@ -70,6 +67,6 @@ lotr.sink_1304 = {
     desc = lotr.sink_1304.d
     is_triggered_only = yes
     immediate = {
-        add_province_modifier = { modifier = prov_sunken days = -1 }
+        add_province_modifier = { province = 1304 modifier = prov_sunken days = -1 }
     }
 }

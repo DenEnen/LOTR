@@ -12,3 +12,6 @@ ProvinceID,Name,Owner,Culture,Terrain,Latitude,Longitude
 
 # NOTE: This CSV is a small sample for prototype purposes. A full high-fidelity
 # province dataset will include thousands of province entries and map bitmaps.
+1203,Numenor_City1,NUM,dunedain,island,12.75,-10.25
+1303,Beleriand_Port,BEL,elven,coast,45.20,-5.20
+1304,Beleriand_Islet,BEL,elven,island,45.25,-5.30

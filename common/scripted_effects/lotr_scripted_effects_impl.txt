@@ -70,3 +70,13 @@ lotr.on_ring_destroyed = {
 #   in EU5, replace them with the engine-accurate scripting calls. The overall structure
 #   (flags, global values, modifiers, and triggered events) follows Paradox's usual modding patterns.
 
+
+# Scripted helper: sink a province by id parameter
+# Usage (example): run_scripted_effect = { id = lotr.sink_province province = 1201 }
+lotr.sink_province = {
+    # expects 'province' parameter
+    add_province_modifier = { province = province modifier = prov_sunken days = -1 }
+    # Optional: engine-specific cleanup (left commented to avoid errors)
+    # set_province_owner = { province = province owner = 0 }
+    # remove_core = { province = province }
+}
