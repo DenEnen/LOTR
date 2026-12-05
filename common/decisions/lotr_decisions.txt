@@ -39,5 +39,74 @@ decisions = {
       factor = 0.8
     }
   }
+reunite_arnor_and_gondor = {
+	potential = {
+		has_global_flag = one_ring_destroyed
+		NOT = { has_global_flag = lotr_reunited_kingdom }
+	}
+	allow = {
+		is_human = yes
+	}
+	effect = {
+		set_global_flag = lotr_reunited_kingdom
+		trigger_event = { id = lotr.3101 }
+		add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+	}
+	ai_will_do = {
+		factor = 0.9
+	}
+}
 
+reclaim_dwarrowdelf = {
+	potential = {
+		has_global_flag = lotr_fourth_age_begun
+		NOT = { has_global_flag = lotr_dwarrowdelf_reclaimed }
+	}
+	allow = {
+		any_country = { exists = yes }
+	}
+	effect = {
+		set_global_flag = lotr_dwarrowdelf_reclaimed
+		add_country_modifier = { who = DWR modifier = dwarrowdelf_restored days = 36500 }
+	}
+	ai_will_do = {
+		factor = 0.8
+	}
+}
+
+launch_fellowship_quest = {
+	potential = {
+		has_global_flag = one_ring_forged
+		NOT = { has_global_flag = lotr_fellowship_active }
+		NOT = { has_global_flag = one_ring_destroyed }
+	}
+	allow = {
+		is_human = yes
+	}
+	effect = {
+		set_global_flag = lotr_fellowship_active
+		trigger_event = { id = lotr.8200 }
+	}
+	ai_will_do = {
+		factor = 0.6
+	}
+}
+
+destroy_the_one_ring = {
+	potential = {
+		has_country_modifier = lotr_ring_holder_bonus
+		NOT = { has_global_flag = one_ring_destroyed }
+	}
+	allow = {
+		is_human = yes
+	}
+	effect = {
+		set_global_flag = one_ring_destroyed
+		run_scripted_effect = { id = lotr.clear_all_ring_modifiers }
+		run_scripted_effect = { id = lotr.on_ring_destroyed }
+	}
+	ai_will_do = {
+		factor = 0.1
+	}
+}
 }
