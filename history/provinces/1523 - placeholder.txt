@@ -1,0 +1,7 @@
+# 1523 - Ered Mithrin
+1523 = {
+    owner = ERI
+    controller = ERI
+    culture = dunedain
+    add_core = ERI
+}
