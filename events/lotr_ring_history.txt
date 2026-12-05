@@ -14,6 +14,8 @@ lotr.1110 = {
         set_global_flag = lotr_ring_lost
         set_global_value = { name = lotr_one_ring_state value = 4 } # 4 = lost
         set_global_string = { name = lotr_ring_holder_country value = "" }
+        # Remove any residual ring modifiers from countries
+        run_scripted_effect = { id = lotr.clear_ring_modifiers_from_all }
     }
 }
 
@@ -44,7 +46,8 @@ lotr.1130 = {
     }
     immediate = {
         set_global_flag = lotr_ring_with_bilbo
-        set_global_string = { name = lotr_ring_holder_country value = "HOB" }
+        # Assign the Ring to Bilbo in the Shire
+        run_scripted_effect = { id = lotr.assign_ring_helper who = HOB province = 1501 }
     }
 }
 
@@ -60,7 +63,8 @@ lotr.1140 = {
     }
     immediate = {
         set_global_flag = lotr_ring_with_frodo
-        set_global_string = { name = lotr_ring_holder_country value = "HOB" }
+        # Assign the Ring to Frodo (still within The Shire)
+        run_scripted_effect = { id = lotr.assign_ring_helper who = HOB province = 1501 }
     }
 }
 

@@ -34,12 +34,8 @@ lotr.1100 = {
     immediate = {
         set_global_flag = lotr_ring_assigned
         set_global_value = { name = lotr_one_ring_state value = 2 }
-        # Record holder: we set a global value to the country who holds the ring.
-        # In a later iteration we can attach the item to a character instead.
-        set_global_string = { name = lotr_ring_holder_country value = "ISL" }
-        # If ISL (Isildur) is not defined in the country files, it will be a placeholder.
-        # Give Isildur's realm a temporary prestige boost for storytelling.
-        add_country_modifier = { modifier = lotr_ring_holder_bonus days = 3650 }
+        # Assign the Ring to Isildur (helper scripted effect applies modifiers safely)
+        run_scripted_effect = { id = lotr.assign_ring_helper who = ISL province = 1103 }
     }
 }
 
@@ -53,20 +49,8 @@ lotr.1200 = {
     }
     mean_time_to_happen = { months = 12 }
     immediate = {
-        # Increase corruption for the holder's country tag (if set)
-        # This uses a country modifier as a proxy for corruption effects.
-        if = {
-            limit = { has_global_string = { name = lotr_ring_holder_country value = "" } }
-            # no holder string set -> do nothing
-        }
-        else = {
-            # read holder tag
-            # This is a pseudo-call: some engines require reading the string into context.
-            # We'll apply a global modifier to the holder by using an event hack below.
-            create_country_event = {
-                id = lotr.1210
-            }
-        }
+        # Apply the yearly corruption effects via the scripted effect which loops safely
+        run_scripted_effect = { id = lotr.apply_ring_corruption_yearly }
     }
 }
 
@@ -125,8 +109,10 @@ lotr.3000 = {
             immediate = {
                 set_global_flag = lotr_ring_destroyed
                 set_global_value = { name = lotr_one_ring_state value = 3 }
-                # global consequences
-                run_scripted_effect = lotr.on_ring_destroyed
+                # Clear ring modifiers globally and grant Age of Men benefit to main kingdoms
+                run_scripted_effect = { id = lotr.clear_ring_modifiers_from_all }
+                add_country_modifier = { who = GON modifier = age_of_men_benefit days = 36500 }
+                add_country_modifier = { who = ARN modifier = age_of_men_benefit days = 36500 }
             }
         }
         else = {

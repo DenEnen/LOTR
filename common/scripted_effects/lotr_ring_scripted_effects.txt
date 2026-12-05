@@ -41,3 +41,13 @@ lotr.on_ring_destroyed = {
     set_global_flag = lotr_ring_destroyed
     add_country_modifier = { who = who modifier = age_of_men_benefit days = 36500 }
 }
+
+# Clear ring modifiers from any country that still has them (helper used when ring is lost/destroyed)
+lotr.clear_ring_modifiers_from_all = {
+    every_country = {
+        limit = { has_country_modifier = ring_corruption }
+        remove_country_modifier = { modifier = ring_corruption }
+        remove_country_modifier = { modifier = lotr_ring_holder_bonus }
+    }
+}
+
